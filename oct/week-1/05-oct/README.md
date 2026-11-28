@@ -27,6 +27,17 @@
 
 ---
 
+### Problem 2: Missing Number
+- **Solution File**: [`problem_2_missing_number.py`](./problem_2_missing_number.py)
+- **Approach**:
+  Use Gauss's summation formula `e_sum = n * (n + 1) // 2` to compute the expected sum of integers from `0` to `n`, subtract the actual sum `a_sum` of `nums`, and return the difference as the missing number.
+- **Time Complexity**: `O(N)` where `N` is the length of `nums` (single pass to compute `sum(nums)`).
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**:
+  When `0` is the missing number (e.g., `nums = [1, 2]`), the expected sum minus actual sum still equals `0`; also when `n` itself is missing (e.g., `nums = [0, 1]`), `e_sum - a_sum` yields `2`.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array.py
