@@ -26,3 +26,4 @@ class Solution(object):
             if forstring==forgoal:
                 out.append(left)
         return out
+
