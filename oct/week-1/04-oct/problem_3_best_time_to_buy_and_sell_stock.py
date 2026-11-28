@@ -10,3 +10,4 @@ class Solution:
             p = max(p, prices[j] - prices[i])
 
         return p
+

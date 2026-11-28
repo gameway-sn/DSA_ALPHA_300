@@ -16,6 +16,15 @@
 - **Edge Case Missed on First Attempt**:
   Inputs containing duplicate numbers (e.g., `nums1 = [4, 9, 5]`, `nums2 = [9, 4, 9, 8, 4]`), which are deduplicated by the set construction and removal on hit.
 
+#### Alternative Solution (v2)
+- **Solution File**: [`problem_1_intersection_of_two_arrays_v2.py`](./problem_1_intersection_of_two_arrays_v2.py)
+- **Approach**:
+  Convert `nums1` and `nums2` into sets `s1` and `s2`, then pop elements from `s1` and append any element present in `s2` to `r`. Because `s1.pop()` removes each visited element, no explicit `.remove()` from `s2` is needed to guarantee unique results.
+- **Time Complexity**: `O(N + M)` where `N = len(nums1)` and `M = len(nums2)`.
+- **Space Complexity**: `O(N + M)` for the two sets.
+- **Edge Case Missed on First Attempt**:
+  Empty input arrays (`nums1 = []` or `nums2 = []`), where `while s1:` exits immediately or no membership checks succeed, returning `[]`.
+
 ---
 
 ## 💬 Discord Submission Command
