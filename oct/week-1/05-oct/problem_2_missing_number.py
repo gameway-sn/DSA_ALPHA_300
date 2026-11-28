@@ -5,3 +5,4 @@ class Solution:
         e_sum = (n*(n+1))//2
         
         return e_sum - a_sum
+

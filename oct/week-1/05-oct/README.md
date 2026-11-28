@@ -38,6 +38,17 @@
 
 ---
 
+### Problem 3: Find All Numbers Disappeared in an Array
+- **Solution File**: [`problem_3_find_all_numbers_disappeared_in_an_array.py`](./problem_3_find_all_numbers_disappeared_in_an_array.py)
+- **Approach**:
+  Use in-place negative sign marking on `nums`. In the first pass, map each value `abs(nums[i])` to index `cur = abs(nums[i]) - 1` and negate `nums[cur]` if it is still positive. In the second pass, any index `i` where `nums[i] > 0` indicates that `i + 1` was never seen in the array.
+- **Time Complexity**: `O(N)` where `N` is the length of `nums` (two linear passes).
+- **Space Complexity**: `O(1)` auxiliary space (excluding the output list `r`).
+- **Edge Case Missed on First Attempt**:
+  Using `abs(nums[i])` when reading values in the first pass, because earlier elements may have already negated `nums[i]`, and guarding with `if nums[cur] > 0` so duplicates do not double-negate a marked index back to positive.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array.py
