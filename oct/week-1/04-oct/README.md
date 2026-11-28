@@ -18,6 +18,17 @@
 
 ---
 
+### Problem 3: Best Time to Buy and Sell Stock
+- **Solution File**: [`problem_3_best_time_to_buy_and_sell_stock.py`](./problem_3_best_time_to_buy_and_sell_stock.py)
+- **Approach**:
+  Track the lowest buy price index `i` seen so far and the maximum profit `p` in a single pass. For each day `j`, if `prices[j] < prices[i]`, update `i = j`; otherwise compute the profit `prices[j] - prices[i]` and update `p = max(p, prices[j] - prices[i])`.
+- **Time Complexity**: `O(N)` where `N` is the length of `prices` (single pass).
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**:
+  Monotonically decreasing prices (e.g., `[7, 6, 4, 3, 1]`) where no profitable transaction exists; initializing `p = 0` ensures `0` is returned instead of a negative profit.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_1_running_sum_of_1d_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_2_max_consecutive_ones.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_3_best_time_to_buy_and_sell_stock.py

@@ -12,3 +12,4 @@ class Solution:
                 return n
         
         return 0
+
