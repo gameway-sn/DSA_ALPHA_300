@@ -18,7 +18,19 @@
 
 ---
 
+### Problem 2: Check If a Word Occurs As Prefix of Any Word
+- **Solution File**: [`problem_2_check_if_a_word_occurs_as_prefix_of_any_word.py`](./problem_2_check_if_a_word_occurs_as_prefix_of_any_word.py)
+- **Approach**:
+  Use a fixed-size sliding window of length `k = len(searchWord)` across `sentence` with pointers `l` and `r`, tracking the 1-indexed word count `r_i` whenever `sentence[l]` hits a space. When the window size equals `k`, check whether `sentence[l:r+1] == searchWord` and whether `l` starts at a word boundary (`l == 0` or `sentence[l-1] == ' '`), returning `r_i` on the first match without `s.find()`.
+- **Time Complexity**: `O(N * K)` where `N = len(sentence)` and `K = len(searchWord)` (window slice comparison at each step).
+- **Space Complexity**: `O(K)` for the temporary substring slice `sentence[l:r+1]`.
+- **Edge Case Missed on First Attempt**:
+  Ensuring the match is a word *prefix* rather than a substring inside a word by checking `(sentence[l-1] == ' ' or l == 0)`, and guarding against `len(sentence) < len(searchWord)`.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day28 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_1_longest_word_with_all_prefixes_present.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_2_check_if_a_word_occurs_as_prefix_of_any_word.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_3_find_smallest_string_with_k_vowels.py
 ```
+
