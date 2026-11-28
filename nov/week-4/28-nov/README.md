@@ -29,8 +29,19 @@
 
 ---
 
+### Problem 3: Shortest Beautiful Substring
+- **Solution File**: [`problem_3_shortest_beautiful_substring.py`](./problem_3_shortest_beautiful_substring.py)
+- **Approach**:
+  Sliding window with two pointers `l` and `r` and a count `c` of `'1'`s in the window. Expand right; whenever `c == k`, first skip leading `'0'`s by advancing `l`, then compare the current window `s[l:r+1]` to `ans` — keeping it if shorter or lexicographically smaller on a tie. Then shrink from the left by decrementing `c` and advancing `l` to search for more valid windows.
+- **Time Complexity**: `O(N)` where `N = len(s)` (each pointer moves at most `N` steps).
+- **Space Complexity**: `O(N)` for the output string `ans` (at most length `N`).
+- **Edge Case Missed on First Attempt**:
+  Stripping leading `'0'`s inside the `while c == k` loop before recording the window, and tie-breaking on equal-length windows using lexicographic comparison (`curr < ans`).
+
+---
+
 ## 💬 Discord Submission Command
 ```text
-/done day28 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_1_longest_word_with_all_prefixes_present.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_2_check_if_a_word_occurs_as_prefix_of_any_word.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_3_find_smallest_string_with_k_vowels.py
+/done day28 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_1_longest_word_with_all_prefixes_present.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_2_check_if_a_word_occurs_as_prefix_of_any_word.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-4/28-nov/problem_3_shortest_beautiful_substring.py
 ```
 

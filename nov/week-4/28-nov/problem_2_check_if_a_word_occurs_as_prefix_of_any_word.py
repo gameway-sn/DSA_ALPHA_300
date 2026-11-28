@@ -21,3 +21,4 @@ class Solution(object):
                 return r_i
 
         return -1
+
