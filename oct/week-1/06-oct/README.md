@@ -18,7 +18,19 @@
 
 ---
 
+### Problem 3: Range Sum Query - Immutable
+- **Solution File**: [`problem_3_range_sum_query_immutable.py`](./problem_3_range_sum_query_immutable.py)
+- **Approach**:
+  Store `nums` on initialization and compute each `sumRange(left, right)` query directly by slicing `self.nums[left : right + 1]` and summing its elements.
+- **Time Complexity**: `O(1)` for `__init__`, `O(N)` per `sumRange` query (where `N = right - left + 1`).
+- **Space Complexity**: `O(1)` auxiliary space (storing reference to `nums`; slicing creates a temporary copy of size `right - left + 1`).
+- **Edge Case Missed on First Attempt**:
+  Single-element range queries where `left == right`, requiring `right + 1` as the exclusive upper slice bound.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_1_running_sum_of_1d_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_2_find_pivot_index.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_3_range_sum_query_immutable.py
 ```
+
