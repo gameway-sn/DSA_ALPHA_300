@@ -7,6 +7,17 @@
 
 ## 📝 Problems & Solutions
 
+### Problem 1: Running Sum of 1d Array
+- **Solution File**: [`problem_1_running_sum_of_1d_array.py`](./problem_1_running_sum_of_1d_array.py)
+- **Approach**:
+  Build the prefix sum in-place using a loop starting from index `1`, adding `nums[i - 1]` to `nums[i]` at each step without using `itertools.accumulate()`.
+- **Time Complexity**: `O(N)` where `N` is the length of `nums`.
+- **Space Complexity**: `O(1)` auxiliary space (in-place modification).
+- **Edge Case Missed on First Attempt**:
+  Single-element arrays (`len(nums) == 1`), where `range(1, 1)` is empty and `nums` is returned unchanged.
+
+---
+
 ### Problem 2: Find Pivot Index
 - **Solution File**: [`problem_2_find_pivot_index.py`](./problem_2_find_pivot_index.py)
 - **Approach**:
