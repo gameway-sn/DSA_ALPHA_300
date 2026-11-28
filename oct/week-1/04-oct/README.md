@@ -22,3 +22,4 @@
 ```text
 /done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_1_running_sum_of_1d_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_2_max_consecutive_ones.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_3_best_time_to_buy_and_sell_stock.py
 ```
+

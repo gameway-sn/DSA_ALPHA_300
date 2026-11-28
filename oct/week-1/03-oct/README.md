@@ -18,6 +18,17 @@
 
 ---
 
+### Problem 2: First Non-Repeating Element in Array
+- **Solution File**: [`problem_2_first_non_repeating_element_in_array.py`](./problem_2_first_non_repeating_element_in_array.py)
+- **Approach**:
+  Perform two passes over `arr`: first build a frequency dictionary `h` using `h.get(n, 0) + 1`, then iterate through `arr` again in order and return the first element with frequency `1` (or `0` if none exists).
+- **Time Complexity**: `O(N)` where `N` is the length of `arr` (two linear passes).
+- **Space Complexity**: `O(N)` for the frequency dictionary `h`.
+- **Edge Case Missed on First Attempt**:
+  Iterating over `arr` rather than `h.keys()` in the second pass ensures the original array order is preserved, and returning `0` handles arrays where every element repeats.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day3 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/03-oct/problem_1_majority_element.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/03-oct/problem_2_first_non_repeating_element_in_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/03-oct/problem_3_count_frequencies_of_array_elements.py
