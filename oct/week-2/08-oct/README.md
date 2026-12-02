@@ -29,6 +29,17 @@
 
 ---
 
+### Problem 3: Reverse Vowels of a String
+- **Solution File**: [`problem_3_reverse_vowels_of_a_string.py`](./problem_3_reverse_vowels_of_a_string.py)
+- **Approach**:
+  Convert `s` to a list of characters and use two pointers `i` and `j` from opposite ends with a vowel set `v = {'a', 'e', 'i', 'o', 'u'}`. Advance `i` forward and `j` backward when pointing at non-vowels; when both point to vowels (checked via `.lower()`), swap them and move both pointers inward, then join back into a string.
+- **Time Complexity**: `O(N)` where `N` is the length of `s`.
+- **Space Complexity**: `O(N)` for converting the immutable string `s` to a character list.
+- **Edge Case Missed on First Attempt**:
+  Uppercase vowels (e.g., `'A'`, `'E'`) handled via `.lower()`, and ensuring `i < j` is checked before swapping when pointers advance in the same iteration.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day8 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/08-oct/problem_1_valid_palindrome.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/08-oct/problem_2_reverse_string.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/08-oct/problem_3_reverse_vowels_of_a_string.py
