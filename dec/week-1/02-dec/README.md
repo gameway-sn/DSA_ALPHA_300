@@ -18,7 +18,19 @@
 
 ---
 
+### Problem 2: Reverse Linked List from M to N
+- **Solution File**: [`problem_2_reverse_linked_list_from_m_to_n.py`](./problem_2_reverse_linked_list_from_m_to_n.py)
+- **Approach**:
+  Use a `dummy` node pointing to `head` and advance `prev` by `m - 1` steps to land right before position `m`, with `curr = prev.next`. Then perform `n - m` in-place head-insertion steps: detach `temp = curr.next`, link `curr.next = temp.next`, and insert `temp` right after `prev` (`temp.next = prev.next; prev.next = temp`).
+- **Time Complexity**: `O(N)` where `N` is the number of nodes in the linked list (single pass).
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**:
+  Reversing starting from `m = 1` (changing `head` itself), which is handled cleanly by using the `dummy` node and returning `dummy.next`, as well as `m == n` where `range(0)` performs zero swaps.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day2 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/02-dec/problem_1_reverse_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/02-dec/problem_2_reverse_linked_list_from_m_to_n.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/02-dec/problem_3_print_linked_list_in_reverse.py
 ```
+
