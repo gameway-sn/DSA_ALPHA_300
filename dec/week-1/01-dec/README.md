@@ -18,7 +18,19 @@
 
 ---
 
+### Problem 2: Count Nodes in a Linked List
+- **Solution File**: [`problem_2_count_nodes_in_a_linked_list.py`](./problem_2_count_nodes_in_a_linked_list.py)
+- **Approach**:
+  Initialize `count = 0` and a pointer `curr = head`. Traverse the linked list while `curr != None`, incrementing `count` by `1` and advancing `curr = curr.next` at each node, then return `count`.
+- **Time Complexity**: `O(N)` where `N` is the number of nodes in the linked list.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**:
+  Empty linked list (`head is None`), where the `while curr != None:` loop does not execute and `0` is returned cleanly.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/01-dec/problem_1_design_singly_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/01-dec/problem_2_count_nodes_in_a_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/01-dec/problem_3_insert_at_head_of_linked_list.py
 ```
+
