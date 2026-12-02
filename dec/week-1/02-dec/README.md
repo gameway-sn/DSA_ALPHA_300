@@ -29,6 +29,17 @@
 
 ---
 
+### Problem 3: Print Linked List in Reverse
+- **Solution File**: [`problem_3_print_linked_list_in_reverse.py`](./problem_3_print_linked_list_in_reverse.py)
+- **Approach**:
+  Traverse the linked list from `llist` using `curr` and push each `curr.data` onto a stack `stk`. Once traversal finishes, pop and print elements from `stk` until it is empty, outputting the node values in reverse order without modifying the list.
+- **Time Complexity**: `O(N)` where `N` is the number of nodes in the linked list (one pass to push, one pass to pop).
+- **Space Complexity**: `O(N)` for the auxiliary stack `stk`.
+- **Edge Case Missed on First Attempt**:
+  Empty linked list (`llist is None`), where both `while` loops skip cleanly and nothing is printed.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day2 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/02-dec/problem_1_reverse_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/02-dec/problem_2_reverse_linked_list_from_m_to_n.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/02-dec/problem_3_print_linked_list_in_reverse.py
