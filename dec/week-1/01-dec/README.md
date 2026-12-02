@@ -29,6 +29,17 @@
 
 ---
 
+### Problem 3: Insert at Head of Linked List
+- **Solution File**: [`problem_3_insert_at_head_of_linked_list.py`](./problem_3_insert_at_head_of_linked_list.py)
+- **Approach**:
+  Create a new node `new_node = Node(x)`, point `new_node.next` to the current `head`, update `head = new_node`, and return `head`.
+- **Time Complexity**: `O(1)` (constant-time pointer re-wiring).
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**:
+  Empty linked list (`head is None`), where `new_node.next` becomes `None` and `new_node` becomes the new single-node `head`.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/01-dec/problem_1_design_singly_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/01-dec/problem_2_count_nodes_in_a_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/01-dec/problem_3_insert_at_head_of_linked_list.py
