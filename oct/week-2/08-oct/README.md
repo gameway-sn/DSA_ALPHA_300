@@ -38,6 +38,15 @@
 - **Edge Case Missed on First Attempt**:
   Uppercase vowels (e.g., `'A'`, `'E'`) handled via `.lower()`, and ensuring `i < j` is checked before swapping when pointers advance in the same iteration.
 
+#### Alternative Solution (v2)
+- **Solution File**: [`problem_3_reverse_vowels_of_a_string_v2.py`](./problem_3_reverse_vowels_of_a_string_v2.py)
+- **Approach**:
+  Use nested `while i < j` loops to skip non-vowels from both ends before swapping `s[i]` and `s[j]`. This guarantees both pointers land on valid vowels (or cross) before any swap is attempted.
+- **Time Complexity**: `O(N)` where `N` is the length of `s`.
+- **Space Complexity**: `O(N)` for converting `s` to a character list.
+- **Edge Case Missed on First Attempt**:
+  Guarding the swap with `if i < j:` after the inner `while` loops prevents an extra swap when pointers meet or cross on strings with no/odd vowels.
+
 ---
 
 ## 💬 Discord Submission Command
