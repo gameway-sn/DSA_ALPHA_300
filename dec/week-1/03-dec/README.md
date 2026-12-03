@@ -19,7 +19,12 @@ Awaiting submission.
 
 ### Problem 3: Remove Nth Node from End of List
 
-Awaiting submission.
+- **Solution File**: [`problem_3_remove_nth_node_from_end_of_list.py`](./problem_3_remove_nth_node_from_end_of_list.py)
+- **Approach**: Count the nodes to find the target index `count - n` from the head.
+  If the target is the head, return its successor. Otherwise, walk to the preceding node and update its `next` pointer to bypass the target.
+- **Time Complexity**: `O(N)` for a list of `N` nodes.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No earlier attempt was supplied. The `pos == 0` branch handles removing the head, including when it is the only node.
 
 ## 💬 Discord Submission Command
 
