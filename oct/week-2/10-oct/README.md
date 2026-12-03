@@ -15,6 +15,14 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: The submitted solution handled empty inputs, but its temporary result list used linear extra space. The backward merge also handles `m = 0` by copying every element from `nums2` into `nums1`.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_1_merge_sorted_array_v2.py`](./problem_1_merge_sorted_array_v2.py)
+- **Approach**: Use the same backward merge as v1. Cache the current `nums2` value and write it whenever it is at least as large as the unread `nums1` value or `nums1` is exhausted.
+- **Time Complexity**: `O(m + n)` in the worst case.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: When `m = 0` or the first input is exhausted, `i` is `-1`. Checking `i >= 0` before reading `nums1[i]` avoids reading the last slot through Python's negative indexing.
+
 ### Problem 2: Squares of a Sorted Array
 
 Awaiting submission.
