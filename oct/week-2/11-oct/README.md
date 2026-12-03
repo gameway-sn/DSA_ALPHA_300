@@ -26,11 +26,14 @@
 
 ### Problem 3: Mean of Array After Removing Some Elements
 
-Awaiting submission.
+- **Solution File**: [`problem_3_mean_of_array_after_removing_some_elements.py`](./problem_3_mean_of_array_after_removing_some_elements.py)
+- **Approach**: Sort the array and skip exactly `N // 20` positions at each end.
+  Sum the remaining values by index and divide by the number of retained elements.
+- **Time Complexity**: `O(N log N)` due to sorting.
+- **Space Complexity**: `O(N)` worst-case auxiliary space for Python's sort. The summation uses `O(1)` extra space.
+- **Edge Case Missed on First Attempt**: Skipping repeated values removed entire groups at the trim boundary. For an array of 20 identical values, exactly one position at each end is trimmed and the remaining 18 values have the original mean.
 
 ## 💬 Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day11 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_1_maximum_average_subarray_i.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_2_max_sum_subarray_of_size_k.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_3_mean_of_array_after_removing_some_elements.py
