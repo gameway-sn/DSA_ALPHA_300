@@ -17,7 +17,12 @@
 
 ### Problem 2: Max Sum Subarray of Size K
 
-Awaiting submission.
+- **Solution File**: [`problem_2_max_sum_subarray_of_size_k.py`](./problem_2_max_sum_subarray_of_size_k.py)
+- **Approach**: Use the first complete window to initialize the running sum and the maximum.
+  Slide the window by adding the incoming value and subtracting the value that leaves, then update the maximum.
+- **Time Complexity**: `O(N)` for `N` input values.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: Starting the maximum at zero returned zero when every window sum was negative. For example, `[-4, -2, -3]` with `k = 2` should return `-5`.
 
 ### Problem 3: Mean of Array After Removing Some Elements
 
