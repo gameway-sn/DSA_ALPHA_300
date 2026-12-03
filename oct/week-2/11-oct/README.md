@@ -1,0 +1,32 @@
+# Day 11 · 11-oct (Sun)
+
+**Topic**: Fixed-size sliding window
+
+**DON'T REACH FOR**: `sum(nums[i:i+k])` inside the loop (`O(N * k)`). Keep a running sum.
+
+## 📝 Problems & Solutions
+
+### Problem 1: Maximum Average Subarray I
+
+- **Solution File**: [`problem_1_maximum_average_subarray_i.py`](./problem_1_maximum_average_subarray_i.py)
+- **Approach**: Add each incoming value to the running sum and subtract the leftmost value when the window exceeds size `k`.
+  Track the largest sum among complete windows and divide it by `k` once at the end.
+- **Time Complexity**: `O(N)` for `N` input values.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No earlier attempt was supplied. Initializing the best sum to negative infinity handles inputs whose window sums are all negative.
+
+### Problem 2: Max Sum Subarray of Size K
+
+Awaiting submission.
+
+### Problem 3: Mean of Array After Removing Some Elements
+
+Awaiting submission.
+
+## 💬 Discord Submission Command
+
+Use this command once all three solution files are published.
+
+```text
+/done day11 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_1_maximum_average_subarray_i.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_2_max_sum_subarray_of_size_k.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_3_mean_of_array_after_removing_some_elements.py
+```
