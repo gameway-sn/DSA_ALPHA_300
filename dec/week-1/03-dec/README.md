@@ -15,7 +15,12 @@
 
 ### Problem 2: Nth Node from End of Linked List
 
-Awaiting submission.
+- **Solution File**: [`problem_2_nth_node_from_end_of_linked_list.py`](./problem_2_nth_node_from_end_of_linked_list.py)
+- **Approach**: Advance `fast` by `k - 1` nodes, returning `-1` if it reaches the tail too early.
+  Then advance `fast` and `slow` together until `fast` reaches the tail. Return `slow.data`.
+- **Time Complexity**: `O(N)` for a list of `N` nodes.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: With an empty list, accessing `fast.next` raised an error. The initial guard returns `-1` for an empty list or a position below 1.
 
 ### Problem 3: Remove Nth Node from End of List
 
@@ -35,8 +40,6 @@ Awaiting submission.
 - **Edge Case Missed on First Attempt**: The original solution already handled head removal. In v2, when `n` equals the list length, `prev` stays `None` and the method returns the old head's successor. This also covers a single-node list.
 
 ## 💬 Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day3 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/03-dec/problem_1_middle_of_the_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/03-dec/problem_2_nth_node_from_end_of_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/03-dec/problem_3_remove_nth_node_from_end_of_list.py
