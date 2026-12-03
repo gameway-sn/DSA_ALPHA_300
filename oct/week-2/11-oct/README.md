@@ -33,6 +33,14 @@
 - **Space Complexity**: `O(N)` worst-case auxiliary space for Python's sort. The summation uses `O(1)` extra space.
 - **Edge Case Missed on First Attempt**: Skipping repeated values removed entire groups at the trim boundary. For an array of 20 identical values, exactly one position at each end is trimmed and the remaining 18 values have the original mean.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_3_mean_of_array_after_removing_some_elements_v2.py`](./problem_3_mean_of_array_after_removing_some_elements_v2.py)
+- **Approach**: Sort the array and compute the trim count with `int(len(arr) * 0.05)`. Sum the elements between the two trim boundaries and divide by the number retained.
+- **Time Complexity**: `O(N log N)` due to sorting.
+- **Space Complexity**: `O(N)` worst-case auxiliary space for Python's sort. The summation uses `O(1)` extra space.
+- **Edge Case Missed on First Attempt**: Duplicates at either boundary each occupy one position, so the loop skips exactly the required number of elements.
+
 ## 💬 Discord Submission Command
 
 ```text
