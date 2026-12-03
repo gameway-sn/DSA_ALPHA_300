@@ -1,0 +1,32 @@
+# Day 10 · 10-oct (Sat)
+
+**Topic**: Two pointers from both ends (merge)
+
+**DON'T REACH FOR**: `sorted(nums1 + nums2)`. Merge from the back in-place.
+
+## 📝 Problems & Solutions
+
+### Problem 1: Merge Sorted Array
+
+- **Solution File**: [`problem_1_merge_sorted_array.py`](./problem_1_merge_sorted_array.py)
+- **Approach**: Read from the ends of both sorted inputs and write the larger value to the rightmost available slot in `nums1`.
+  Stop when `nums2` is exhausted. Any unread values from `nums1` are already in their final positions.
+- **Time Complexity**: `O(m + n)` in the worst case.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: The submitted solution handled empty inputs, but its temporary result list used linear extra space. The backward merge also handles `m = 0` by copying every element from `nums2` into `nums1`.
+
+### Problem 2: Squares of a Sorted Array
+
+Awaiting submission.
+
+### Problem 3: Sort Array By Parity
+
+Awaiting submission.
+
+## 💬 Discord Submission Command
+
+Use this command once all three solution files are published.
+
+```text
+/done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_1_merge_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_2_squares_of_a_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_3_sort_array_by_parity.py
+```
