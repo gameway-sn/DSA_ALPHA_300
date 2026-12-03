@@ -26,6 +26,14 @@ Awaiting submission.
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No earlier attempt was supplied. The `pos == 0` branch handles removing the head, including when it is the only node.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_3_remove_nth_node_from_end_of_list_v2.py`](./problem_3_remove_nth_node_from_end_of_list_v2.py)
+- **Approach**: Give `fast` a lead of `n - 1` nodes, then advance both pointers until `fast` reaches the tail. At that point `slow` is the target, and `prev` is its predecessor if it has one.
+- **Time Complexity**: `O(N)` for a single pass over a list of `N` nodes.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: The original solution already handled head removal. In v2, when `n` equals the list length, `prev` stays `None` and the method returns the old head's successor. This also covers a single-node list.
+
 ## 💬 Discord Submission Command
 
 Use this command once all three solution files are published.
