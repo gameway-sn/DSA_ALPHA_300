@@ -27,6 +27,26 @@
 
 ---
 
+### Problem 2: Remove Duplicates from Sorted Array
+- **Solution File**: [`problem_2_remove_duplicates_from_sorted_array.py`](./problem_2_remove_duplicates_from_sorted_array.py)
+- **Approach**:
+  Use two same-direction pointers starting at index `1`: write pointer `i` and read pointer `j`. Since `nums` is sorted, whenever `nums[j] != nums[i - 1]`, a new unique value is found—write it to `nums[i]` and increment `i`. Return `i` as the count of unique elements.
+- **Time Complexity**: `O(N)` where `N` is the length of `nums` (single pass).
+- **Space Complexity**: `O(1)` auxiliary space (in-place modification).
+- **Edge Case Missed on First Attempt**:
+  Single-element array (`len(nums) == 1`), where `range(1, 1)` is empty and `i = 1` is returned directly.
+
+---
+
+### Problem 3: Remove Element
+- **Solution File**: [`problem_3_remove_element.py`](./problem_3_remove_element.py)
+- **Approach**: Scan `nums` with `j` and use `i` as the next write position. Each time `nums[j]` differs from `val`, swap it into position `i` and advance `i`. Return `i` as the length of the retained prefix.
+- **Time Complexity**: `O(N)` for a single pass over `nums`.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No earlier attempt was supplied. If every element equals `val`, `i` stays at zero and the retained prefix is empty.
+
+---
+
 ## 💬 Discord Submission Command
 ```text
 /done day9 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_1_move_zeroes.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_2_remove_duplicates_from_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_3_remove_element.py
