@@ -34,11 +34,14 @@
 
 ### Problem 3: Sort Array By Parity
 
-Awaiting submission.
+- **Solution File**: [`problem_3_sort_array_by_parity.py`](./problem_3_sort_array_by_parity.py)
+- **Approach**: Advance the left pointer past even values and move the right pointer left past odd values.
+  When the left value is odd and the right value is even, swap them in place and move the right pointer left.
+- **Time Complexity**: `O(N)` for `N` input values.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No earlier attempt was supplied. With all odd values, the right pointer moves left until the pointers meet without performing a swap.
 
 ## 💬 Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_1_merge_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_2_squares_of_a_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_3_sort_array_by_parity.py
