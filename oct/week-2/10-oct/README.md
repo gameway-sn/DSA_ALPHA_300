@@ -25,7 +25,12 @@
 
 ### Problem 2: Squares of a Sorted Array
 
-Awaiting submission.
+- **Solution File**: [`problem_2_squares_of_a_sorted_array.py`](./problem_2_squares_of_a_sorted_array.py)
+- **Approach**: Compare the squares at both ends of the remaining input and write the larger one into the last available output slot.
+  Move the chosen pointer inward and fill the result from right to left.
+- **Time Complexity**: `O(N)` for `N` input values.
+- **Space Complexity**: `O(N)` for the result and `O(1)` auxiliary space excluding the result.
+- **Edge Case Missed on First Attempt**: No earlier attempt was supplied. The `i <= j` condition processes the final element when both pointers meet, including a single-element input.
 
 ### Problem 3: Sort Array By Parity
 
