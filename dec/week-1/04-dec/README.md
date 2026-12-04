@@ -35,11 +35,14 @@
 
 ### Problem 3: Happy Number (same pattern)
 
-Awaiting submission.
+- **Solution File**: [`problem_3_happy_number.py`](./problem_3_happy_number.py)
+- **Approach**: Apply the sum-of-squared-digits transform once to the slow value and twice to the fast value each iteration.
+  Return `True` if the slow value reaches 1, or `False` if the two values meet elsewhere.
+- **Time Complexity**: `O(log N)` in the usual digit-operation analysis. The initial transform scans the digits of `N`, and for the supported 32-bit inputs its result is at most 810.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. For `N = 1`, both values meet at 1 on the first iteration, so the happiness check must run before the cycle check.
 
 ## 💬 Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/04-dec/problem_1_linked_list_cycle.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/04-dec/problem_2_linked_list_cycle_ii.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/04-dec/problem_3_happy_number.py
