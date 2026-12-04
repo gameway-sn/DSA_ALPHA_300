@@ -26,11 +26,14 @@
 
 ### Problem 3: Longest Substring Without Repeating Characters
 
-Awaiting submission.
+- **Solution File**: [`problem_3_longest_substring_without_repeating_characters.py`](./problem_3_longest_substring_without_repeating_characters.py)
+- **Approach**: Keep the current window's characters in a set. When the next character is already present, remove characters from the left until the earlier occurrence leaves the window.
+  Add the new character and record the longest window seen.
+- **Time Complexity**: `O(N)` expected because each character enters and leaves the set at most once.
+- **Space Complexity**: `O(min(N, A))` auxiliary space for an alphabet of size `A`.
+- **Edge Case Missed on First Attempt**: No failing case was identified. An empty string returns `0`, and a string of identical characters returns `1`.
 
 ## Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day14 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_1_max_consecutive_ones_iii.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_2_longest_repeating_character_replacement.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_3_longest_substring_without_repeating_characters.py
