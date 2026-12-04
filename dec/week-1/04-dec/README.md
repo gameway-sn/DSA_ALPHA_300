@@ -15,6 +15,15 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No failing input was identified in the submitted pointer logic. A single node with no successor returns `False`, and a node pointing to itself returns `True`.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_1_linked_list_cycle_v2.py`](./problem_1_linked_list_cycle_v2.py)
+- **Approach**: Use a truthiness check to ensure the fast pointer can take two steps, while the slow pointer takes one.
+  Return `True` when the pointers meet. The judge's `ListNode` uses identity for equality.
+- **Time Complexity**: `O(N)` for `N` distinct reachable nodes.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. An empty list skips the loop and returns `False`, and a self-loop makes the pointers meet on their first step.
+
 ### Problem 2: Linked List Cycle II (find start of cycle)
 
 Awaiting submission.
