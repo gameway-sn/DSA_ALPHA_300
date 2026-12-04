@@ -28,7 +28,12 @@ Awaiting submission.
 
 ### Problem 3: Sort Array By Parity (using bubble)
 
-Awaiting submission.
+- **Solution File**: [`problem_3_sort_array_by_parity_using_bubble.py`](./problem_3_sort_array_by_parity_using_bubble.py)
+- **Approach**: Swap adjacent pairs when an odd value precedes an even value. Shorten each pass by one position and stop after a pass with no swaps.
+  Values of the same parity keep their original order.
+- **Time Complexity**: `O(N²)` worst case and `O(N)` best case.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: The submitted debug print emitted output for every comparison. Arrays already partitioned by parity exit after one pass without swaps.
 
 ## Discord Submission Command
 
