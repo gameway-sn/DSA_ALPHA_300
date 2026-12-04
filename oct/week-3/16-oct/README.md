@@ -25,11 +25,13 @@
 
 ### Problem 3: Sort Characters By Frequency (manual)
 
-Awaiting submission.
+- **Solution File**: [`problem_3_sort_characters_by_frequency_manual.py`](./problem_3_sort_characters_by_frequency_manual.py)
+- **Approach**: Count characters in a dictionary and place them into buckets by frequency. Traverse the buckets from highest to lowest frequency to build the result.
+- **Time Complexity (intended)**: `O(N)` expected with independent buckets.
+- **Space Complexity (intended)**: `O(N)` with independent buckets.
+- **Edge Case Missed on First Attempt**: The submitted bucket initialization shares one list across all buckets, which can produce extra characters. A string such as `"aaa"` also raises `IndexError` because frequency `N` requires a bucket at index `N`. The submitted file includes the proposed fix as a comment.
 
 ## Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day16 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_1_selection_sort.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_2_find_k_smallest_elements_using_selection.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_3_sort_characters_by_frequency_manual.py
