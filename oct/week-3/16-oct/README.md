@@ -16,7 +16,12 @@
 
 ### Problem 2: Find K Smallest Elements (using selection)
 
-Awaiting submission.
+- **Solution File**: [`problem_2_find_k_smallest_elements_using_selection.py`](./problem_2_find_k_smallest_elements_using_selection.py)
+- **Approach**: Run the first `k` passes of selection sort. Each pass finds the smallest remaining value and swaps it into the next prefix position.
+  Return a copy of the resulting sorted prefix.
+- **Time Complexity**: `O(N * k)` for `N` input values.
+- **Space Complexity**: `O(1)` auxiliary space excluding the `O(k)` returned list.
+- **Edge Case Missed on First Attempt**: No failing case was identified for `0 <= k <= N`. With `k = 0`, the method skips all passes and returns an empty list.
 
 ### Problem 3: Sort Characters By Frequency (manual)
 
