@@ -18,6 +18,14 @@ Awaiting submission.
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No failing case was identified. An already sorted list returns after one pass, and empty and single-element lists require no comparisons.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_2_bubble_sort_with_early_exit_optimization_v2.py`](./problem_2_bubble_sort_with_early_exit_optimization_v2.py)
+- **Approach**: Each pass places the largest remaining value at the end of the unsorted prefix. Shorten the next pass by one position and stop when a pass makes no swaps.
+- **Time Complexity**: `O(N²)` worst case and `O(N)` best case.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. An already sorted list still exits after the first pass.
+
 ### Problem 3: Sort Array By Parity (using bubble)
 
 Awaiting submission.
