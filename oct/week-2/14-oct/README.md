@@ -17,7 +17,12 @@
 
 ### Problem 2: Longest Repeating Character Replacement
 
-Awaiting submission.
+- **Solution File**: [`problem_2_longest_repeating_character_replacement.py`](./problem_2_longest_repeating_character_replacement.py)
+- **Approach**: Update the window's letter counts as the pointers advance. Keep the highest frequency seen so far and shrink when the window exceeds that frequency plus `k`.
+  The stored frequency can exceed the current window's maximum after shrinking, but a new best length is reached only when an actual window supports it.
+- **Time Complexity**: `O(N)` because each pointer advances at most `N` times.
+- **Space Complexity**: `O(1)` auxiliary space for 26 uppercase-letter counts.
+- **Edge Case Missed on First Attempt**: No failing case was identified. With `k = 0`, the result is the length of the longest run of identical characters.
 
 ### Problem 3: Longest Substring Without Repeating Characters
 
