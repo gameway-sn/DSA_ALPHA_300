@@ -17,7 +17,12 @@
 
 ### Problem 2: Find All Anagrams in a String
 
-Awaiting submission.
+- **Solution File**: [`problem_2_find_all_anagrams_in_a_string.py`](./problem_2_find_all_anagrams_in_a_string.py)
+- **Approach**: Count the pattern letters in a 26-slot array. Maintain a second array for the current window by adding the incoming letter and removing the outgoing letter.
+  Record the starting index when a full window has the same counts as the pattern.
+- **Time Complexity**: `O(len(s) + len(p))` because each comparison checks at most 26 counts.
+- **Space Complexity**: `O(1)` auxiliary space excluding the returned indices.
+- **Edge Case Missed on First Attempt**: No failing case was identified. If the pattern is longer than the source, no full window forms and the method returns an empty list.
 
 ### Problem 3: Permutation in String
 
