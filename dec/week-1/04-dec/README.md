@@ -26,7 +26,12 @@
 
 ### Problem 2: Linked List Cycle II (find start of cycle)
 
-Awaiting submission.
+- **Solution File**: [`problem_2_linked_list_cycle_ii.py`](./problem_2_linked_list_cycle_ii.py)
+- **Approach**: Advance the slow pointer one step and the fast pointer two steps until they meet or the fast pointer runs out of nodes.
+  After a meeting, advance one pointer from the head and one from the meeting point at the same speed. Their next meeting is the cycle entry.
+- **Time Complexity**: `O(N)` for `N` distinct reachable nodes.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: Distinct nodes with equal values must be treated as separate nodes. The code compares node identity in both phases and returns `None` for an empty or acyclic list.
 
 ### Problem 3: Happy Number (same pattern)
 
