@@ -26,11 +26,14 @@
 
 ### Problem 3: Permutation in String
 
-Awaiting submission.
+- **Solution File**: [`problem_3_permutation_in_string.py`](./problem_3_permutation_in_string.py)
+- **Approach**: Count the letters in `s1` and maintain a second frequency array for the current window in `s2`.
+  Add incoming letters, remove outgoing letters, and return `True` as soon as a full window matches the pattern's counts.
+- **Time Complexity**: `O(len(s1) + len(s2))` because each comparison checks at most 26 counts.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified for the supported inputs. When `s1` is longer than `s2`, no full window forms and the method returns `False`.
 
 ## Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_1_contains_duplicate_ii.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_2_find_all_anagrams_in_a_string.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_3_permutation_in_string.py
