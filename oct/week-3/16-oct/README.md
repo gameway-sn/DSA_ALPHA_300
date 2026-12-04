@@ -31,8 +31,16 @@
 - **Space Complexity (intended)**: `O(N)` with independent buckets.
 - **Edge Case Missed on First Attempt**: The submitted bucket initialization shares one list across all buckets, which can produce extra characters. A string such as `"aaa"` also raises `IndexError` because frequency `N` requires a bucket at index `N`. The submitted file includes the proposed fix as a comment.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_3_sort_characters_by_frequency_manual_v2.py`](./problem_3_sort_characters_by_frequency_manual_v2.py)
+- **Approach**: Count each character and place it in an independent bucket indexed by frequency. Visit the buckets from highest to lowest frequency and join the repeated character groups.
+- **Time Complexity**: `O(N)` expected for `N` characters.
+- **Space Complexity**: `O(N)` auxiliary space for the counts, buckets, and string fragments.
+- **Edge Case Missed on First Attempt**: With `N + 1` independent buckets, a string such as `"aaa"` fits in bucket `N` and produces only the expected characters.
+
 ## Discord Submission Command
 
 ```text
-/done day16 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_1_selection_sort.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_2_find_k_smallest_elements_using_selection.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_3_sort_characters_by_frequency_manual.py
+/done day16 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_1_selection_sort.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_2_find_k_smallest_elements_using_selection.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_3_sort_characters_by_frequency_manual_v2.py
 ```
