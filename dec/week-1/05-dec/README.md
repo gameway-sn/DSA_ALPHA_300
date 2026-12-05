@@ -46,6 +46,14 @@
 - **Space Complexity** — `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt** — An empty input would make the submitted stack approach pop from an empty list. The dummy head lets an empty input return `1` and handles all-9 inputs such as `9 → 9` becoming `1 → 0 → 0`.
 
+#### Alternative Solution (v2)
+
+- **Solution** — [problem_3_add_1_to_a_linked_list_number_v2.py](./problem_3_add_1_to_a_linked_list_number_v2.py)
+- **Approach** — Reverse the list in place so the least significant digit comes first. Propagate the carry, appending a node if it outlasts the list, then reverse the list again to restore digit order.
+- **Time Complexity** — `O(N)` for a list of `N` digits.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — An empty list leaves no node to read after reversal. The early return produces `1`, consistent with the original solution.
+
 ## Discord Submission Command
 
 ```text
