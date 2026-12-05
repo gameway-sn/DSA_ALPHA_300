@@ -40,11 +40,13 @@
 
 ### Problem 3 · Add 1 to a Linked List Number
 
-Awaiting submission.
+- **Solution** — [problem_3_add_1_to_a_linked_list_number.py](./problem_3_add_1_to_a_linked_list_number.py)
+- **Approach** — Track the rightmost digit below 9 while walking the list. Increment that digit and zero the trailing 9s in place. A dummy head supplies the leading `1` when every digit is a 9.
+- **Time Complexity** — `O(N)` for a list of `N` digits.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — An empty input would make the submitted stack approach pop from an empty list. The dummy head lets an empty input return `1` and handles all-9 inputs such as `9 → 9` becoming `1 → 0 → 0`.
 
 ## Discord Submission Command
-
-Use this command once the Problem 3 solution is pushed.
 
 ```text
 /done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_1_merge_two_sorted_lists.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_2_add_two_numbers_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_3_add_1_to_a_linked_list_number.py
