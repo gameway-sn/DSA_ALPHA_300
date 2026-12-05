@@ -14,6 +14,14 @@
 - **Space Complexity** — `O(1)` auxiliary space. The result reuses the input nodes.
 - **Edge Case Missed on First Attempt** — First-attempt history was not provided. With one empty input, the remainder loop returns the other list. With both inputs empty, the result is `None`.
 
+#### Alternative Solution (v2)
+
+- **Solution** — [problem_1_merge_two_sorted_lists_v2.py](./problem_1_merge_two_sorted_lists_v2.py)
+- **Approach** — Merge with a dummy head and take from the first list on ties. When either list runs out, attach the remaining chain with a single pointer assignment.
+- **Time Complexity** — `O(M + N)` worst case. Attaching the remaining chain takes `O(1)` time.
+- **Space Complexity** — `O(1)` auxiliary space. The result reuses the input nodes.
+- **Edge Case Missed on First Attempt** — First-attempt history was not provided. With one empty input, the final assignment attaches the other list directly. With both inputs empty, it leaves the result empty.
+
 ### Problem 2 · Add Two Numbers (Linked List)
 
 Awaiting submission.
