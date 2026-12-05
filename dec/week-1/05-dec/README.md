@@ -24,7 +24,11 @@
 
 ### Problem 2 · Add Two Numbers (Linked List)
 
-Awaiting submission.
+- **Solution** — [problem_2_add_two_numbers_linked_list.py](./problem_2_add_two_numbers_linked_list.py)
+- **Approach** — Walk both lists from the least significant digit, adding each pair of digits and the carry. Append the sum modulo 10 behind a dummy head, then continue through any remaining digits and append a final carry if needed.
+- **Time Complexity** — `O(max(M, N))` for input lists of lengths `M` and `N`.
+- **Space Complexity** — `O(1)` auxiliary space and `O(max(M, N))` space for the output nodes.
+- **Edge Case Missed on First Attempt** — First-attempt history was not provided. For `9 → 9` plus `1`, the carry crosses the longer list and produces `0 → 0 → 1`.
 
 ### Problem 3 · Add 1 to a Linked List Number
 
@@ -32,7 +36,7 @@ Awaiting submission.
 
 ## Discord Submission Command
 
-Use this command once the remaining two solution files are pushed.
+Use this command once the Problem 3 solution is pushed.
 
 ```text
 /done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_1_merge_two_sorted_lists.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_2_add_two_numbers_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_3_add_1_to_a_linked_list_number.py
