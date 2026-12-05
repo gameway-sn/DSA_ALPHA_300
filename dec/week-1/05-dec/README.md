@@ -1,0 +1,31 @@
+# Day 5 · 05-dec (Sat)
+
+**Topic** — Merge sorted lists (echo of Oct Day 10 merge)
+
+**DON'T REACH FOR** — Converting to arrays first. In-place pointer re-wiring.
+
+## Problems & Solutions
+
+### Problem 1 · Merge Two Sorted Lists
+
+- **Solution** — [problem_1_merge_two_sorted_lists.py](./problem_1_merge_two_sorted_lists.py)
+- **Approach** — Use a dummy head and a tail pointer. Compare the current nodes and link the smaller one to the tail, taking from the second list on ties. When one list runs out, link the remaining nodes in order and return the node after the dummy head.
+- **Time Complexity** — `O(M + N)` for input lists of lengths `M` and `N`.
+- **Space Complexity** — `O(1)` auxiliary space. The result reuses the input nodes.
+- **Edge Case Missed on First Attempt** — First-attempt history was not provided. With one empty input, the remainder loop returns the other list. With both inputs empty, the result is `None`.
+
+### Problem 2 · Add Two Numbers (Linked List)
+
+Awaiting submission.
+
+### Problem 3 · Add 1 to a Linked List Number
+
+Awaiting submission.
+
+## Discord Submission Command
+
+Use this command once the remaining two solution files are pushed.
+
+```text
+/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_1_merge_two_sorted_lists.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_2_add_two_numbers_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/05-dec/problem_3_add_1_to_a_linked_list_number.py
+```
