@@ -30,6 +30,14 @@
 - **Space Complexity** — `O(1)` auxiliary space and `O(max(M, N))` space for the output nodes.
 - **Edge Case Missed on First Attempt** — First-attempt history was not provided. For `9 → 9` plus `1`, the carry crosses the longer list and produces `0 → 0 → 1`.
 
+#### Alternative Solution (v2)
+
+- **Solution** — [problem_2_add_two_numbers_linked_list_v2.py](./problem_2_add_two_numbers_linked_list_v2.py)
+- **Approach** — Use one loop while either list has a digit or a carry remains. Treat missing digits as zero, append `total % 10`, and carry `total // 10` to the next iteration.
+- **Time Complexity** — `O(max(M, N))` for input lists of lengths `M` and `N`.
+- **Space Complexity** — `O(1)` auxiliary space and `O(max(M, N))` space for the output nodes.
+- **Edge Case Missed on First Attempt** — First-attempt history was not provided. For `9` plus `9`, the loop runs once more after both lists end and appends the final `1`.
+
 ### Problem 3 · Add 1 to a Linked List Number
 
 Awaiting submission.
