@@ -31,12 +31,14 @@
 
 ### Problem 3: Remove Linked List Elements (by value)
 
-Awaiting solution.
+- **Solution File**: [problem_3_remove_linked_list_elements.py](./problem_3_remove_linked_list_elements.py)
+- **Approach**: Scan the original list and link each node whose value differs from the target after the last retained node. A dummy head handles deletions at the front. Clear the final link to remove any trailing matches.
+- **Time Complexity**: `O(N)` for one pass over the nodes.
+- **Space Complexity**: `O(1)` auxiliary space, including the dummy node.
+- **Edge Case Missed on First Attempt**: No earlier attempt was supplied. When every node matches, the result is empty because the dummy remains the tail.
 
 ## Discord Submission Command
 
-Template pending the solution for Problem 3.
-
 ```text
-/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_1_remove_duplicates_from_sorted_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_2_remove_duplicates_from_sorted_list_ii.py <link_to_prob_3>
+/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_1_remove_duplicates_from_sorted_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_2_remove_duplicates_from_sorted_list_ii.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_3_remove_linked_list_elements.py
 ```
