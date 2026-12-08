@@ -21,6 +21,14 @@
 - **Space Complexity**: `O(1)` auxiliary space, including the dummy node.
 - **Edge Case Missed on First Attempt**: No earlier attempt was supplied. When a duplicate run reaches the end, the final assignment clears the retained tail's link to that run.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [problem_2_remove_duplicates_from_sorted_list_ii_v2.py](./problem_2_remove_duplicates_from_sorted_list_ii_v2.py)
+- **Approach**: Compare each node with its successor. If their values match, skip the entire run. Otherwise, append the current node to the result and advance the retained tail.
+- **Time Complexity**: `O(N)` since the scan advances through each node once.
+- **Space Complexity**: `O(1)` auxiliary space, including the dummy node.
+- **Edge Case Missed on First Attempt**: Both versions handle trailing duplicates. This version explicitly clears the retained tail's link after the scan, which also leaves an empty result if every value repeats.
+
 ### Problem 3: Remove Linked List Elements (by value)
 
 Awaiting solution.
