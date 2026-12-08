@@ -24,12 +24,14 @@
 
 ### Problem 3: Insert at Tail of DLL
 
-Awaiting solution.
+- **Solution File**: [problem_3_insert_at_tail_of_dll.py](./problem_3_insert_at_tail_of_dll.py)
+- **Approach**: Set the new node as the head when the list is empty. Otherwise, walk to the current tail and link it to the new node in both directions. Increment the size after insertion.
+- **Time Complexity**: `O(N)` in the worst case because the list stores only the head.
+- **Space Complexity**: `O(1)` auxiliary space, with one new list node per insertion.
+- **Edge Case Missed on First Attempt**: Inserting into an empty list set the new head's `prev` to itself. Leaving `prev` at `None` lets backward traversal terminate at the head.
 
 ## Discord Submission Command
 
-Template pending the solution for Problem 3.
-
 ```text
-/done day8 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/08-dec/problem_1_design_doubly_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/08-dec/problem_2_insert_at_head_of_dll.py <link_to_prob_3>
+/done day8 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/08-dec/problem_1_design_doubly_linked_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/08-dec/problem_2_insert_at_head_of_dll.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/08-dec/problem_3_insert_at_tail_of_dll.py
 ```
