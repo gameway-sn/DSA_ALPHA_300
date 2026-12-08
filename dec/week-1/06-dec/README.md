@@ -15,7 +15,11 @@
 
 ### Problem 2: Remove Duplicates from Sorted List II (all occurrences)
 
-Awaiting solution.
+- **Solution File**: [problem_2_remove_duplicates_from_sorted_list_ii.py](./problem_2_remove_duplicates_from_sorted_list_ii.py)
+- **Approach**: Scan the sorted list with two adjacent pointers and skip each entire run of equal values. Use a dummy head to link the original nodes whose values appear exactly once. After the scan, attach the final singleton if present or terminate the result.
+- **Time Complexity**: `O(N)` since the scan only advances forward.
+- **Space Complexity**: `O(1)` auxiliary space, including the dummy node.
+- **Edge Case Missed on First Attempt**: No earlier attempt was supplied. When a duplicate run reaches the end, the final assignment clears the retained tail's link to that run.
 
 ### Problem 3: Remove Linked List Elements (by value)
 
@@ -23,8 +27,8 @@ Awaiting solution.
 
 ## Discord Submission Command
 
-Template pending solutions for Problems 2 and 3.
+Template pending the solution for Problem 3.
 
 ```text
-/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_1_remove_duplicates_from_sorted_list.py <link_to_prob_2> <link_to_prob_3>
+/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_1_remove_duplicates_from_sorted_list.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-1/06-dec/problem_2_remove_duplicates_from_sorted_list_ii.py <link_to_prob_3>
 ```
