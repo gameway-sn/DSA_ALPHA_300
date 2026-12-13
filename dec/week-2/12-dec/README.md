@@ -24,14 +24,18 @@
 
 **Edge Case Missed on First Attempt** · After moving a node, backward traversal from the tail stopped at the old head. Set the old head's `prev` to the moved node so backward traversal reaches the new head.
 
-### 3. Delete Last Node of DLL (O(1) with tail pointer)
+### 3. [Delete Last Node of DLL (O(1) with tail pointer)](problem_3_delete_last_node_of_dll.py)
 
-Solution pending.
+**Approach** · Use the tail's `prev` pointer to find the new tail and clear its `next` link. Clear both endpoints when deleting the only node, and decrement the size after each successful deletion.
+
+**Time Complexity** · `O(1)` per deletion.
+
+**Space Complexity** · `O(1)` auxiliary space per deletion.
+
+**Edge Case Missed on First Attempt** · None found. The submitted code handles an empty list and resets both endpoints when deleting the only node.
 
 ### Discord Submission Command
 
-Replace the placeholder once problem 3 is published.
-
 ```text
-/done day12 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_1_design_lru_cache.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_2_move_a_node_to_front_of_dll.py <link_to_prob_3>
+/done day12 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_1_design_lru_cache.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_2_move_a_node_to_front_of_dll.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_3_delete_last_node_of_dll.py
 ```
