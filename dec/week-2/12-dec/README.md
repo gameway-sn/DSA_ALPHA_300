@@ -4,9 +4,15 @@
 
 **DON'T REACH FOR** · `collections.OrderedDict` (the shortcut). Build DLL + dict together.
 
-### 1. Design LRU Cache
+### 1. [Design LRU Cache](problem_1_design_lru_cache.py)
 
-Solution pending.
+**Approach** · Map keys to nodes in a doubly linked list ordered from least to most recently used. Move a node to the most recent end on a hit or update, and remove the least recent node when the cache exceeds capacity.
+
+**Time Complexity** · `O(1)` average per `get` and `put`, amortized over dictionary growth.
+
+**Space Complexity** · `O(C)` for capacity `C`.
+
+**Edge Case Missed on First Attempt** · Updating an existing key increased the size and could evict another entry. Reuse the existing node, update its value, and refresh its position while keeping the same entry count.
 
 ### 2. [Move a Node to Front of DLL](problem_2_move_a_node_to_front_of_dll.py)
 
@@ -24,8 +30,8 @@ Solution pending.
 
 ### Discord Submission Command
 
-Replace the two placeholders with the corresponding GitHub links once those solutions are published.
+Replace the placeholder once problem 3 is published.
 
 ```text
-/done day12 <link_to_prob_1> https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_2_move_a_node_to_front_of_dll.py <link_to_prob_3>
+/done day12 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_1_design_lru_cache.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/dec/week-2/12-dec/problem_2_move_a_node_to_front_of_dll.py <link_to_prob_3>
 ```
