@@ -16,6 +16,15 @@
 - **Edge Case Missed on First Attempt**:
   Single-element arrays `nums = [1]` returning immediately with `count = 1`, and alternating sequences where the majority element appears predominantly in the second half.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_1_majority_element_v2.py`](./problem_1_majority_element_v2.py)
+- **Approach**: This variant returns all values occurring more than `N // 3` times. Use two Boyer-Moore candidates and a second pass to verify their frequencies.
+  Sort the qualifying values in ascending order. At most two values can qualify.
+- **Time Complexity**: `O(N)`.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. A value occurring exactly `N // 3` times is excluded.
+
 ---
 
 ### Problem 2: First Non-Repeating Element in Array
@@ -30,6 +39,4 @@
 ---
 
 ## 💬 Discord Submission Command
-```text
-/done day3 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/03-oct/problem_1_majority_element.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/03-oct/problem_2_first_non_repeating_element_in_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/03-oct/problem_3_count_frequencies_of_array_elements.py
-```
+The complete command requires a solution for Count Frequencies of Array Elements.
