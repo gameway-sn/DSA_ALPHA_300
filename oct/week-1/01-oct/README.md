@@ -16,6 +16,16 @@
 - **Edge Case Missed on First Attempt**:
   Using the same element twice (prevented by looking up complement before adding current element) and handling duplicate values that sum up to target.
 
+#### Alternative Solution (v2)
+- **Solution File**: [`problem_1_two_sum_v2.py`](./problem_1_two_sum_v2.py)
+- **Approach**:
+  Traverse the array by index and look up each value's complement in a dictionary of earlier indices.
+  If the complement is present, return the stored index and the current index. Otherwise, record the current value and index.
+- **Time Complexity**: `O(N)`
+- **Space Complexity**: `O(N)`
+- **Edge Case Missed on First Attempt**:
+  A pair can contain equal values, such as `[3, 3]` with target `6`. Checking before insertion ensures the two indices are distinct.
+
 ---
 
 ### Problem 2: Contains Duplicate
@@ -42,7 +52,7 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/01-oct/problem_1_two_sum.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/01-oct/problem_2_contains_duplicate.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/01-oct/problem_3_single_number.py
+/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/01-oct/problem_1_two_sum_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/01-oct/problem_2_contains_duplicate.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/01-oct/problem_3_single_number.py
 ```
 
 
