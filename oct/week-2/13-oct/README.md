@@ -15,6 +15,15 @@
 - **Space Complexity**: `O(N)` auxiliary space in the worst case.
 - **Edge Case Missed on First Attempt**: No failing case was identified. In `[1, 2, 3, 1, 1]` with `k = 1`, updating the index after the first distant repeat lets the final pair qualify.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_1_contains_duplicate_ii_v2.py`](./problem_1_contains_duplicate_ii_v2.py)
+- **Approach**: Keep the latest index of each value in a dictionary. For a repeated value, test whether the absolute difference between the stored and current indices is at most `k`.
+  If the pair is too far apart, record the current index so the next occurrence is checked against the closest prior one.
+- **Time Complexity**: `O(N)` expected.
+- **Space Complexity**: `O(N)` auxiliary space in the worst case.
+- **Edge Case Missed on First Attempt**: No failing case was identified. With `k = 0`, equal values at distinct indices never qualify.
+
 ### Problem 2: Find All Anagrams in a String
 
 - **Solution File**: [`problem_2_find_all_anagrams_in_a_string.py`](./problem_2_find_all_anagrams_in_a_string.py)
@@ -36,5 +45,5 @@
 ## Discord Submission Command
 
 ```text
-/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_1_contains_duplicate_ii.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_2_find_all_anagrams_in_a_string.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_3_permutation_in_string.py
+/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_1_contains_duplicate_ii_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_2_find_all_anagrams_in_a_string.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_3_permutation_in_string.py
 ```
