@@ -20,8 +20,13 @@ Solution pending.
 
 ### Problem 3: Reverse Array
 
-Solution pending.
+- **Solution File**: [`problem_3_reverse_array.py`](./problem_3_reverse_array.py)
+- **Approach**: Start one index at each end of the array and swap the two values using a temporary variable.
+  Move both indices inward after each swap and return the original array after the indices meet or cross.
+- **Time Complexity**: `O(N)`.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. An empty or single-element array needs no swaps, and the middle element of an odd-length array stays in place.
 
 ## Discord Submission Command
 
-The complete command requires solutions for Find Max in Array and Reverse Array.
+The complete command requires a solution for Find Max in Array.
