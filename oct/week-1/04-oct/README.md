@@ -38,10 +38,21 @@
 - **Edge Case Missed on First Attempt**:
   Monotonically decreasing prices (e.g., `[7, 6, 4, 3, 1]`) where no profitable transaction exists; initializing `p = 0` ensures `0` is returned instead of a negative profit.
 
+
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_3_best_time_to_buy_and_sell_stock_v2.py`](./problem_3_best_time_to_buy_and_sell_stock_v2.py)
+- **Approach**:
+  Track the index `i` of the lowest price seen so far.
+  Compute each day's profit as `s = prices[j] - prices[i]` and keep the largest profit in `m`.
+- **Time Complexity**: `O(N)` for one pass over the prices.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. Empty and decreasing price lists both return `0`.
+
 ---
 
 ## 💬 Discord Submission Command
 ```text
-/done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_1_running_sum_of_1d_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_2_max_consecutive_ones.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_3_best_time_to_buy_and_sell_stock.py
+/done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_1_running_sum_of_1d_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_2_max_consecutive_ones.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/04-oct/problem_3_best_time_to_buy_and_sell_stock_v2.py
 ```
 
