@@ -15,3 +15,11 @@
 - **Time complexity** `O(N)) on average for one pass with dictionary lookups.
 - **Space complexity** `O(min(N + 1, K))` auxiliary space for the remainder frequencies, with positive `K`.
 - **Edge case** For `[-1, 1]` with `k = 5`, the result is `1`. Python's modulo handles the negative prefix, and the initial zero remainder counts the subarray that starts at index zero.
+
+## Contiguous Array
+
+- **Solution** [contiguous_array.py](contiguous_array.py)
+- **Approach** Track the difference between the counts of ones and zeros. If a balance repeats, the subarray between those indices contains equal counts. Store the earliest index for each balance to maximize the length.
+- **Time complexity** `O(N)` on average for one pass with dictionary lookups.
+- **Space complexity** `O(N)` auxiliary space for the earliest-index dictionary.
+- **Edge case** The initial entry `{0: -1}` handles balanced subarrays that start at index zero. For `[0, 1]`, the result is `2`.
