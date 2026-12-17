@@ -69,10 +69,21 @@
 - **Edge Case Missed on First Attempt**:
   Using `abs(nums[i])` when reading values in the first pass, because earlier elements may have already negated `nums[i]`, and guarding with `if nums[cur] > 0` so duplicates do not double-negate a marked index back to positive.
 
+
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_3_find_all_numbers_disappeared_in_an_array_v2.py`](./problem_3_find_all_numbers_disappeared_in_an_array_v2.py)
+- **Approach**:
+  For every value, use its absolute value minus one as an index and force the entry there to be negative.
+  Scan the marked array and return the one-based indices of the entries that are still positive.
+- **Time Complexity**: `O(N)` for two passes over `nums`.
+- **Space Complexity**: `O(1)` auxiliary space excluding the result list. The marking pass modifies `nums` in place.
+- **Edge Case Missed on First Attempt**: No failing case was identified. Repeated values keep the corresponding entry negative because each mark uses its absolute value.
+
 ---
 
 ## 💬 Discord Submission Command
 ```text
-/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array.py
+/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array_v2.py
 ```
 
