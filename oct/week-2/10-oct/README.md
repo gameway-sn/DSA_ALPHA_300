@@ -23,6 +23,14 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: When `m = 0` or the first input is exhausted, `i` is `-1`. Checking `i >= 0` before reading `nums1[i]` avoids reading the last slot through Python's negative indexing.
 
+#### Alternative Solution (v3)
+
+- **Solution File** [problem_1_merge_sorted_array_v3.py](problem_1_merge_sorted_array_v3.py)
+- **Approach** Compare the last unread values from both inputs and write the larger one into the last available slot of `nums1`. Copy any remaining values from `nums2`. Remaining values from `nums1` already occupy their final positions.
+- **Time Complexity** `O(M + N)` in the worst case.
+- **Space Complexity** `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** The submitted method returned `nums1`. The saved method returns `None`, including when either input has no values to merge.
+
 ### Problem 2: Squares of a Sorted Array
 
 - **Solution File**: [`problem_2_squares_of_a_sorted_array.py`](./problem_2_squares_of_a_sorted_array.py)
@@ -44,5 +52,5 @@
 ## 💬 Discord Submission Command
 
 ```text
-/done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_1_merge_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_2_squares_of_a_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_3_sort_array_by_parity.py
+/done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_1_merge_sorted_array_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_2_squares_of_a_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_3_sort_array_by_parity.py
 ```
