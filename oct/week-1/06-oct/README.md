@@ -27,6 +27,17 @@
 - **Edge Case Missed on First Attempt**:
   Pivot at index `0` (where left sum is `0` and right sum `t - nums[0]` is `0`, e.g., `[2, 1, -1]`) or at the last index `N - 1`; checking `ls == rs` before updating `ls` handles index `0` cleanly.
 
+
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_2_find_pivot_index_v2.py`](./problem_2_find_pivot_index_v2.py)
+- **Approach**:
+  Use the total sum and a running left sum to calculate the right sum at each index.
+  Return the first index where both sums match, then return `-1` if the scan finds no match.
+- **Time Complexity**: `O(N)` to compute the total and scan for the pivot.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. With multiple pivots, such as in `[0, 0, 0]`, the scan returns the leftmost one.
+
 ---
 
 ### Problem 3: Range Sum Query - Immutable
@@ -42,6 +53,6 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_1_running_sum_of_1d_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_2_find_pivot_index.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_3_range_sum_query_immutable.py
+/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_1_running_sum_of_1d_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_2_find_pivot_index_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/06-oct/problem_3_range_sum_query_immutable.py
 ```
 
