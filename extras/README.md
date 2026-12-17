@@ -23,3 +23,11 @@
 - **Time complexity** `O(N)` on average for one pass with dictionary lookups.
 - **Space complexity** `O(N)` auxiliary space for the earliest-index dictionary.
 - **Edge case** The initial entry `{0: -1}` handles balanced subarrays that start at index zero. For `[0, 1]`, the result is `2`.
+
+## Remove Duplicates from Sorted Array II
+
+- **Solution** [remove_duplicates_from_sorted_array_ii.py](remove_duplicates_from_sorted_array_ii.py)
+- **Approach** Scan the sorted array and count consecutive copies of each value. Write the first two copies of each run into the retained prefix and return its length.
+- **Time complexity** `O(N)` for one pass.
+- **Space complexity** `O(1)` auxiliary space.
+- **Edge case** An empty array returns `0` before the read and write indices are initialized. A run such as `[1, 1, 1]` retains two values.
