@@ -20,12 +20,16 @@ Awaiting submission.
 
 ### Problem 3: Reverse Array in Groups
 
-Awaiting submission.
+- **Solution File** [problem_3_reverse_array_in_groups.py](problem_3_reverse_array_in_groups.py)
+- **Approach** Reverse each group of `k` elements in place by swapping from both ends. After the loop, reverse the final group, which may have fewer than `k` elements.
+- **Time Complexity** `O(N)` for `N` array elements and positive `k`.
+- **Space Complexity** `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** No failing case was identified for positive `k`. For `[1, 2, 3, 4, 5]` with `k = 3`, the final short group is also reversed, giving `[3, 2, 1, 5, 4]`.
 
 ## Discord Submission Command
 
-The complete command requires solution links for Problems 2 and 3.
+The complete command requires the solution link for Problem 2.
 
 ```text
-/done day7 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/07-oct/problem_1_rotate_array.py <link_to_problem_2> <link_to_problem_3>
+/done day7 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/07-oct/problem_1_rotate_array.py <link_to_problem_2> https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/07-oct/problem_3_reverse_array_in_groups.py
 ```
