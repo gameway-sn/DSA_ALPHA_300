@@ -31,6 +31,12 @@ oct/week-4/22-oct/
 
 ---
 
+## Extra Problems
+
+Solutions for problems outside the syllabus are saved and pushed under `extras/` using the problem title in snake_case. The [extras README](extras/README.md) records the approach, complexity, and an edge case for each submission. Revised solutions use version suffixes such as `_v2.py`.
+
+---
+
 ## 📜 Daily Rules & Program Guidelines
 
 ### 1. Daily Rhythm
@@ -63,7 +69,7 @@ Every data structure must be built from primitives. Using shortcuts defeats the 
   - ❌ `s[::-1]` / `reversed()` (write the reversal loop manually)
 
 ### 3. README Per Problem / Day Format
-Each folder contains a `README.md` documenting:
+Each curriculum day folder contains a `README.md` documenting:
 1. **Approach** (2–3 lines)
 2. **Time & Space Complexity**
 3. **One Edge Case Missed on First Attempt**
