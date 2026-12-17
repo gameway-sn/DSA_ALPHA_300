@@ -49,8 +49,16 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No earlier attempt was supplied. With all odd values, the right pointer moves left until the pointers meet without performing a swap.
 
+#### Alternative Solution (v2)
+
+- **Solution File** [problem_3_sort_array_by_parity_v2.py](problem_3_sort_array_by_parity_v2.py)
+- **Approach** Scan from left to right and swap each even value into the next position in the even prefix. Advance the write index after each swap and return the partitioned list.
+- **Time Complexity** `O(N)` for one pass.
+- **Space Complexity** `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** No failing case was identified. If every value is odd, the scan makes no swaps.
+
 ## 💬 Discord Submission Command
 
 ```text
-/done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_1_merge_sorted_array_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_2_squares_of_a_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_3_sort_array_by_parity.py
+/done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_1_merge_sorted_array_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_2_squares_of_a_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/10-oct/problem_3_sort_array_by_parity_v2.py
 ```
