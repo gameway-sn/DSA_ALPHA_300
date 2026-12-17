@@ -54,10 +54,19 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No earlier attempt was supplied. If every element equals `val`, `i` stays at zero and the retained prefix is empty.
 
+
+#### Alternative Solution (v2)
+
+- **Solution File** [problem_3_remove_element_v2.py](problem_3_remove_element_v2.py)
+- **Approach** Scan with a read index and copy each value that differs from `val` to the next write position. Return the write index as the length of the retained prefix.
+- **Time Complexity** `O(N)` for one pass.
+- **Space Complexity** `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** No failing case was identified. If every value equals `val`, the write index stays at zero.
+
 ---
 
 ## 💬 Discord Submission Command
 ```text
-/done day9 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_1_move_zeroes_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_2_remove_duplicates_from_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_3_remove_element.py
+/done day9 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_1_move_zeroes_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_2_remove_duplicates_from_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_3_remove_element_v2.py
 ```
 
