@@ -25,6 +25,17 @@
 - **Edge Case Missed on First Attempt**:
   Empty input arrays (`nums1 = []` or `nums2 = []`), where `while s1:` exits immediately or no membership checks succeed, returning `[]`.
 
+
+#### Alternative Solution (v3)
+
+- **Solution File**: [`problem_1_intersection_of_two_arrays_v3.py`](./problem_1_intersection_of_two_arrays_v3.py)
+- **Approach**:
+  Build a set from each input to deduplicate values.
+  Iterate through the second set and append each value found in the first set.
+- **Time Complexity**: `O(N + M)` on average for arrays of lengths `N` and `M`.
+- **Space Complexity**: `O(N + M)` auxiliary space in the worst case for the two sets.
+- **Edge Case Missed on First Attempt**: No failing case was identified. Repeated values in both arrays appear only once in the result.
+
 ---
 
 ### Problem 2: Missing Number
@@ -51,6 +62,6 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array.py
+/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array.py
 ```
 
