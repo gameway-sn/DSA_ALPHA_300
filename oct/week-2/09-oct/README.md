@@ -25,6 +25,15 @@
 - **Edge Case Missed on First Attempt**:
   Avoids accessing `nums[i]` before bounds checking and handles all-zero or no-zero arrays in a single clean pass.
 
+
+#### Alternative Solution (v3)
+
+- **Solution File** [problem_1_move_zeroes_v3.py](problem_1_move_zeroes_v3.py)
+- **Approach** Read the array from left to right and copy each nonzero value to the next write position. Fill the remaining positions with zeros after the scan.
+- **Time Complexity** `O(N)` for the scan and zero fill.
+- **Space Complexity** `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** The submitted method returned the list. This version returns `None` for every input, including an empty list.
+
 ---
 
 ### Problem 2: Remove Duplicates from Sorted Array
@@ -49,6 +58,6 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day9 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_1_move_zeroes.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_2_remove_duplicates_from_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_3_remove_element.py
+/done day9 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_1_move_zeroes_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_2_remove_duplicates_from_sorted_array.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/09-oct/problem_3_remove_element.py
 ```
 
