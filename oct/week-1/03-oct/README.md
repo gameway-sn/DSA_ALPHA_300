@@ -36,6 +36,17 @@
 - **Edge Case Missed on First Attempt**:
   Iterating over `arr` rather than `h.keys()` in the second pass ensures the original array order is preserved, and returning `0` handles arrays where every element repeats.
 
+
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_2_first_non_repeating_element_in_array_v2.py`](./problem_2_first_non_repeating_element_in_array_v2.py)
+- **Approach**:
+  Count each value in a plain dictionary using `hs.get(n, 0)` and incrementing the result.
+  Scan the array in input order and return the first value with a count of one.
+- **Time Complexity**: `O(N)` for two passes.
+- **Space Complexity**: `O(U)` for `U` distinct values, up to `O(N)`.
+- **Edge Case Missed on First Attempt**: No failing case was identified. An empty array or an array with no unique values returns `0`.
+
 ---
 
 ## 💬 Discord Submission Command
