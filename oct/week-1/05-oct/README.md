@@ -47,6 +47,17 @@
 - **Edge Case Missed on First Attempt**:
   When `0` is the missing number (e.g., `nums = [1, 2]`), the expected sum minus actual sum still equals `0`; also when `n` itself is missing (e.g., `nums = [0, 1]`), `e_sum - a_sum` yields `2`.
 
+
+#### Alternative Solution (v2)
+
+- **Solution File**: [`problem_2_missing_number_v2.py`](./problem_2_missing_number_v2.py)
+- **Approach**:
+  XOR each input value with its one-based index to combine the input with the expected values from `1` through `len(nums)`.
+  Matching values cancel. Since XOR with `0` has no effect, the accumulator gives the missing number even when it is `0`.
+- **Time Complexity**: `O(N)` for one pass over `nums`.
+- **Space Complexity**: `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt**: No failing case was identified. When `0` is missing, every positive value cancels and the result is `0`.
+
 ---
 
 ### Problem 3: Find All Numbers Disappeared in an Array
@@ -62,6 +73,6 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array.py
+/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_1_intersection_of_two_arrays_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_2_missing_number_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-1/05-oct/problem_3_find_all_numbers_disappeared_in_an_array.py
 ```
 
