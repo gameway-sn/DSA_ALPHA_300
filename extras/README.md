@@ -31,3 +31,11 @@
 - **Time complexity** `O(N)` for one pass.
 - **Space complexity** `O(1)` auxiliary space.
 - **Edge case** An empty array returns `0` before the read and write indices are initialized. A run such as `[1, 1, 1]` retains two values.
+
+## Kth Smallest Element
+
+- **Solution** [kth_smallest_element.py](kth_smallest_element.py)
+- **Approach** Run the first `k` passes of selection sort in place. Each pass moves the smallest remaining element into the next position, so the single value at index `k - 1` is the answer for `1 <= k <= N`.
+- **Time complexity** `O(N * k)` for `N` input elements.
+- **Space complexity** `O(1)` auxiliary space.
+- **Edge case** Repeated values occupy separate ranks. For `[3, 1, 1, 2]` with `k = 2`, the result is `1`.
