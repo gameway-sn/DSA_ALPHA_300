@@ -48,8 +48,17 @@
 - **Space Complexity**: `O(N)` auxiliary space for the counts, buckets, and string fragments.
 - **Edge Case Missed on First Attempt**: With `N + 1` independent buckets, a string such as `"aaa"` fits in bucket `N` and produces only the expected characters.
 
+#### Alternative Solution (v3)
+
+- **Solution File** — [problem_3_sort_characters_by_frequency_manual_v3.py](./problem_3_sort_characters_by_frequency_manual_v3.py)
+- **Approach** — Count each character, then selection-sort the distinct characters by descending frequency.
+  Repeat each character by its count when building the result.
+- **Time Complexity** — `O(N + D²)` expected for `N` input characters and `D` distinct characters.
+- **Space Complexity** — `O(N + D)` including the string fragments used to assemble the result.
+- **Edge Case Missed on First Attempt** — Sorting individual characters by frequency can leave equal-frequency characters interleaved. For `"abab"`, sorting distinct characters and expanding their counts produces `"aabb"`.
+
 ## Discord Submission Command
 
 ```text
-/done day16 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_1_selection_sort_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_2_find_k_smallest_elements_using_selection.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_3_sort_characters_by_frequency_manual_v2.py
+/done day16 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_1_selection_sort_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_2_find_k_smallest_elements_using_selection.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_3_sort_characters_by_frequency_manual_v3.py
 ```
