@@ -40,8 +40,17 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: The submitted debug print emitted output for every comparison. Arrays already partitioned by parity exit after one pass without swaps.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_3_sort_array_by_parity_using_bubble_v2.py](./problem_3_sort_array_by_parity_using_bubble_v2.py)
+- **Approach** — Swap adjacent odd-even pairs in place so even values move left. Shorten each pass and stop when a pass makes no swaps.
+  Values of the same parity keep their original order.
+- **Time Complexity** — `O(N²)` worst case and `O(N)` best case.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — An already partitioned input such as `[2, 4, 3, 1]` returns after one pass without swaps or debug output.
+
 ## Discord Submission Command
 
 ```text
-/done day15 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_1_bubble_sort.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_2_bubble_sort_with_early_exit_optimization.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_3_sort_array_by_parity_using_bubble.py
+/done day15 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_1_bubble_sort.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_2_bubble_sort_with_early_exit_optimization.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_3_sort_array_by_parity_using_bubble_v2.py
 ```
