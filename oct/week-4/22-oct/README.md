@@ -18,6 +18,17 @@
 
 ---
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_1_binary_search_v2.py](./problem_1_binary_search_v2.py)
+- **Approach** — Search a closed interval using `low + (high - low) // 2` for the midpoint. Compare the middle value to the target and discard the half that cannot contain it.
+  Return the matching index or `-1` once the bounds cross.
+- **Time Complexity** — `O(log N)`.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — An empty list starts with `high = -1` and returns `-1` without indexing the list.
+
+---
+
 ### Problem 2: Search Insert Position
 - **Solution File**: [`problem_2_search_insert_position.py`](./problem_2_search_insert_position.py)
 - **Approach**:
@@ -42,5 +53,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day22 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_1_binary_search.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_2_search_insert_position.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_3_first_bad_version.py
+/done day22 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_1_binary_search_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_2_search_insert_position.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_3_first_bad_version.py
 ```
