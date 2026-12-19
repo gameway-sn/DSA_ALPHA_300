@@ -15,6 +15,15 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No earlier attempt was supplied. Initializing the best sum to negative infinity handles inputs whose window sums are all negative.
 
+#### Alternative Solution (v2)
+
+- **Solution File**: [problem_1_maximum_average_subarray_i_v2.py](./problem_1_maximum_average_subarray_i_v2.py)
+- **Approach** — Maintain a running sum as elements enter and leave the fixed-size window.
+  Divide each complete window's sum by `k` and keep the largest average.
+- **Time Complexity** — `O(N)` for `N` input values.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — The original solution already handled all-negative windows. For `[-4, -2, -3]` with `k = 2`, this version also returns `-2.5`.
+
 ### Problem 2: Max Sum Subarray of Size K
 
 - **Solution File**: [`problem_2_max_sum_subarray_of_size_k.py`](./problem_2_max_sum_subarray_of_size_k.py)
@@ -44,5 +53,5 @@
 ## 💬 Discord Submission Command
 
 ```text
-/done day11 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_1_maximum_average_subarray_i.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_2_max_sum_subarray_of_size_k.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_3_mean_of_array_after_removing_some_elements.py
+/done day11 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_1_maximum_average_subarray_i_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_2_max_sum_subarray_of_size_k.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_3_mean_of_array_after_removing_some_elements.py
 ```
