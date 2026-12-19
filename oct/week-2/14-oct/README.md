@@ -15,6 +15,15 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No failing case was identified. With `k = 0`, every zero is excluded immediately, and an all-zero input returns `0`.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_1_max_consecutive_ones_iii_v2.py](./problem_1_max_consecutive_ones_iii_v2.py)
+- **Approach** — Maintain counts of ones and zeros as the window expands. If the zero count exceeds `k`, shrink from the left until the window is valid again.
+  Record the largest valid length using the two indices.
+- **Time Complexity** — `O(N)` because each pointer advances at most `N` times.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — No failing case was identified. For `[1, 1, 0, 1]` with `k = 0`, an incoming zero causes the left pointer to pass both leading ones and the zero. The best length remains `2`.
+
 ### Problem 2: Longest Repeating Character Replacement
 
 - **Solution File**: [`problem_2_longest_repeating_character_replacement.py`](./problem_2_longest_repeating_character_replacement.py)
@@ -36,5 +45,5 @@
 ## Discord Submission Command
 
 ```text
-/done day14 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_1_max_consecutive_ones_iii.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_2_longest_repeating_character_replacement.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_3_longest_substring_without_repeating_characters.py
+/done day14 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_1_max_consecutive_ones_iii_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_2_longest_repeating_character_replacement.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_3_longest_substring_without_repeating_characters.py
 ```
