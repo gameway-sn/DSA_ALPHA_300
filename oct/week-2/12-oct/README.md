@@ -26,11 +26,14 @@
 
 ### Problem 3: Fruit Into Baskets
 
-Awaiting submission.
+- **Solution File** — [problem_3_fruit_into_baskets.py](./problem_3_fruit_into_baskets.py)
+- **Approach** — Expand the window to the right and count each fruit type. When a third type enters, move the left pointer and remove types whose counts reach zero.
+  Once the window contains at most two types, update the longest length.
+- **Time Complexity** — `O(N)) because each pointer advances at most `N` times.
+- **Space Complexity** — `O(1)` auxiliary space because the dictionary holds at most three fruit types.
+- **Edge Case Missed on First Attempt** — No earlier attempt was supplied. With `[1, 1, 2, 3, 2, 3]`, both copies of `1` must leave the window before its type is removed. The longest valid window has length `4`.
 
 ## 💬 Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day12 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/12-oct/problem_1_minimum_size_subarray_sum.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/12-oct/problem_2_longest_subarray_with_sum_k.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/12-oct/problem_3_fruit_into_baskets.py
