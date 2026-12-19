@@ -14,6 +14,15 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No failing case was identified. When the current element is already the suffix minimum, the scan leaves `pos` at `-1` and skips the swap.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_1_selection_sort_v2.py](./problem_1_selection_sort_v2.py)
+- **Approach** — For each position before the last, scan the unsorted suffix and track the index of its minimum.
+  Swap the minimum into the current position and return the same list after sorting.
+- **Time Complexity** — `O(N²)` comparisons in the best and worst cases.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — No failing case was identified. Empty and single-element lists skip the loop and are returned directly.
+
 ### Problem 2: Find K Smallest Elements (using selection)
 
 - **Solution File**: [`problem_2_find_k_smallest_elements_using_selection.py`](./problem_2_find_k_smallest_elements_using_selection.py)
@@ -42,5 +51,5 @@
 ## Discord Submission Command
 
 ```text
-/done day16 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_1_selection_sort.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_2_find_k_smallest_elements_using_selection.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_3_sort_characters_by_frequency_manual_v2.py
+/done day16 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_1_selection_sort_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_2_find_k_smallest_elements_using_selection.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/16-oct/problem_3_sort_characters_by_frequency_manual_v2.py
 ```
