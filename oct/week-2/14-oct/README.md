@@ -33,6 +33,15 @@
 - **Space Complexity**: `O(1)` auxiliary space for 26 uppercase-letter counts.
 - **Edge Case Missed on First Attempt**: No failing case was identified. With `k = 0`, the result is the length of the longest run of identical characters.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_2_longest_repeating_character_replacement_v2.py](./problem_2_longest_repeating_character_replacement_v2.py)
+- **Approach** — Count characters in a dictionary and retain the highest frequency reached. When the window length exceeds that frequency plus `k`, move the left pointer once to cancel the latest expansion.
+  The retained frequency can exceed the current window's actual maximum. When that happens, the window can keep its previous best length without increasing it using the outdated count.
+- **Time Complexity** — `O(N)` expected for `N` characters.
+- **Space Complexity** — `O(1)` auxiliary space for the fixed uppercase English alphabet.
+- **Edge Case Missed on First Attempt** — No failing case was identified. With `s = "AABC"` and `k = 1`, the best length stays at `3` after the left pointer moves, even though the remaining window `"ABC"` would need two replacements.
+
 ### Problem 3: Longest Substring Without Repeating Characters
 
 - **Solution File**: [`problem_3_longest_substring_without_repeating_characters.py`](./problem_3_longest_substring_without_repeating_characters.py)
@@ -45,5 +54,5 @@
 ## Discord Submission Command
 
 ```text
-/done day14 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_1_max_consecutive_ones_iii_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_2_longest_repeating_character_replacement.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_3_longest_substring_without_repeating_characters.py
+/done day14 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_1_max_consecutive_ones_iii_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_2_longest_repeating_character_replacement_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_3_longest_substring_without_repeating_characters.py
 ```
