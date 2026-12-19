@@ -8,7 +8,12 @@
 
 ### Problem 1: Bubble Sort
 
-Awaiting submission.
+- **Solution File** — [problem_1_bubble_sort.py](./problem_1_bubble_sort.py)
+- **Approach** — Compare adjacent values and swap out-of-order pairs in place. Each pass moves the largest remaining value to the end of the unsorted prefix.
+  Shorten the next pass by one position and stop early when a pass makes no swaps.
+- **Time Complexity** — `O(N²)` in the worst case and `O(N)` for an already sorted list.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — No earlier attempt was supplied. Empty and single-element lists return without any comparisons.
 
 ### Problem 2: Bubble Sort with Early-Exit Optimization
 
@@ -36,8 +41,6 @@ Awaiting submission.
 - **Edge Case Missed on First Attempt**: The submitted debug print emitted output for every comparison. Arrays already partitioned by parity exit after one pass without swaps.
 
 ## Discord Submission Command
-
-Use this command once all three solution files are published.
 
 ```text
 /done day15 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_1_bubble_sort.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_2_bubble_sort_with_early_exit_optimization.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-3/15-oct/problem_3_sort_array_by_parity_using_bubble.py
