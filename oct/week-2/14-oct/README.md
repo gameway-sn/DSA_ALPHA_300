@@ -51,8 +51,17 @@
 - **Space Complexity**: `O(min(N, A))` auxiliary space for an alphabet of size `A`.
 - **Edge Case Missed on First Attempt**: No failing case was identified. An empty string returns `0`, and a string of identical characters returns `1`.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_3_longest_substring_without_repeating_characters_v2.py](./problem_3_longest_substring_without_repeating_characters_v2.py)
+- **Approach** — Use `enumerate` to get each incoming character and its index. When the character is already in the set, remove characters from the left until its earlier occurrence is gone.
+  Add the character and update the longest length from the window bounds.
+- **Time Complexity** — `O(N)` expected because each character enters and leaves the set at most once.
+- **Space Complexity** — `O(min(N, A))` auxiliary space for an alphabet of size `A`.
+- **Edge Case Missed on First Attempt** — No failing case was identified. For `"abba"`, the second `"b"` requires removing both the leading `"a"` and the earlier `"b"`. The longest length is `2`.
+
 ## Discord Submission Command
 
 ```text
-/done day14 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_1_max_consecutive_ones_iii_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_2_longest_repeating_character_replacement_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_3_longest_substring_without_repeating_characters.py
+/done day14 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_1_max_consecutive_ones_iii_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_2_longest_repeating_character_replacement_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/14-oct/problem_3_longest_substring_without_repeating_characters_v2.py
 ```
