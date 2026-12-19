@@ -51,8 +51,17 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**: No failing case was identified for the supported inputs. When `s1` is longer than `s2`, no full window forms and the method returns `False`.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_3_permutation_in_string_v2.py](./problem_3_permutation_in_string_v2.py)
+- **Approach** — Count the letters in `s1` and maintain a dictionary of letter counts for a window of length `len(s1)` in `s2`.
+  Delete counts that reach zero and return `True` when the two dictionaries match.
+- **Time Complexity** — `O(len(s1) + len(s2))` because each dictionary comparison checks at most 26 entries for lowercase English letters.
+- **Space Complexity** — `O(1)` auxiliary space for the fixed alphabet.
+- **Edge Case Missed on First Attempt** — No failing case was identified. For `s1 = "ab"` and `s2 = "cba"`, deleting the zero count for `c` lets the final window match.
+
 ## Discord Submission Command
 
 ```text
-/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_1_contains_duplicate_ii_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_2_find_all_anagrams_in_a_string.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_3_permutation_in_string.py
+/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_1_contains_duplicate_ii_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_2_find_all_anagrams_in_a_string.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/13-oct/problem_3_permutation_in_string_v2.py
 ```
