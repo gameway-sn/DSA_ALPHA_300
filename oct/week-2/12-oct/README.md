@@ -17,7 +17,12 @@
 
 ### Problem 2: Longest Subarray with Sum K
 
-Awaiting submission.
+- **Solution File** — [problem_2_longest_subarray_with_sum_k.py](./problem_2_longest_subarray_with_sum_k.py)
+- **Approach** — Record the earliest index of each prefix sum in a dictionary. At each index, look up the current prefix sum minus `k` to find the longest qualifying subarray ending there.
+  This works with negative values as well as positive values and zeros.
+- **Time Complexity** — `O(N)` on average with dictionary lookups.
+- **Space Complexity** — `O(N)` auxiliary space for the prefix sums.
+- **Edge Case Missed on First Attempt** — No earlier attempt was supplied. Seeding the zero prefix at index `-1` lets the method count subarrays that start at index `0`. For `[2, -2, 3]` with `k = 3`, it returns `3`.
 
 ### Problem 3: Fruit Into Baskets
 
