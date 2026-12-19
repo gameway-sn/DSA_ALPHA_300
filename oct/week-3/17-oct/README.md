@@ -21,7 +21,11 @@ Awaiting submission.
 
 ### Problem 3 — Sort Array with 3 Elements (0,1,2)
 
-Awaiting submission.
+- **Solution File** — [problem_3_sort_array_with_3_elements_0_1_2.py](./problem_3_sort_array_with_3_elements_0_1_2.py)
+- **Approach** — Use insertion sort to arrange the zeros, ones, and twos in place. For each key, shift larger values right within the sorted prefix and insert the key into the gap.
+- **Time Complexity** — `O(N²)` worst case and `O(N)` for an already sorted list.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — A zero can move all the way to index zero. For `[2, 2, 0]`, the result in place is `[0, 2, 2]`.
 
 ## Discord Submission Command
 
