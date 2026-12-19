@@ -50,8 +50,17 @@
 - **Space Complexity**: `O(N)` worst-case auxiliary space for Python's sort. The summation uses `O(1)` extra space.
 - **Edge Case Missed on First Attempt**: Duplicates at either boundary each occupy one position, so the loop skips exactly the required number of elements.
 
+#### Alternative Solution (v3)
+
+- **Solution File** — [problem_3_mean_of_array_after_removing_some_elements_v3.py](./problem_3_mean_of_array_after_removing_some_elements_v3.py)
+- **Approach** — Sort the array and skip the lowest and highest five percent by index.
+  Sum the retained values and divide by `len(arr) - (2 * n)`, where `n` is the number of values trimmed from each end.
+- **Time Complexity** — `O(N log N)` due to sorting.
+- **Space Complexity** — `O(N)` worst-case auxiliary space for Python's sort. The summation uses `O(1)` extra space.
+- **Edge Case Missed on First Attempt** — Trimming by index preserves repeated values within the retained range. For 20 identical values, the denominator is 18.
+
 ## 💬 Discord Submission Command
 
 ```text
-/done day11 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_1_maximum_average_subarray_i_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_2_max_sum_subarray_of_size_k.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_3_mean_of_array_after_removing_some_elements.py
+/done day11 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_1_maximum_average_subarray_i_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_2_max_sum_subarray_of_size_k.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-2/11-oct/problem_3_mean_of_array_after_removing_some_elements_v3.py
 ```
