@@ -51,7 +51,16 @@
 
 ---
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_3_valid_perfect_square_v2.py](./problem_3_valid_perfect_square_v2.py)
+- **Approach** — Binary-search the inclusive range `[0, num]` and compare each midpoint squared with `num`.
+  Return `True` on an exact match or `False` when the bounds cross.
+- **Time Complexity** — `O(log(num + 1))` for positive inputs, with constant time for zero.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — Both versions handle a square at the last remaining candidate. For `num = 1`, the loop still checks the midpoint when both bounds equal `1`.
+
 ## 💬 Discord Submission Command
 ```text
-/done day23 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_1_sqrt_x_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_2_guess_number_higher_or_lower.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_3_valid_perfect_square.py
+/done day23 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_1_sqrt_x_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_2_guess_number_higher_or_lower.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_3_valid_perfect_square_v2.py
 ```
