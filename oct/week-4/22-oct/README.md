@@ -40,6 +40,17 @@
 
 ---
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_2_search_insert_position_v2.py](./problem_2_search_insert_position_v2.py)
+- **Approach** — Search the half-open interval `[l, h)` and return immediately on a match.
+  If the interval becomes empty, the two bounds meet at the insertion index.
+- **Time Complexity** — `O(log N)`.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — The empty list starts with both bounds at zero and returns `0` without indexing the list.
+
+---
+
 ### Problem 3: First Bad Version
 - **Solution File**: [`problem_3_first_bad_version.py`](./problem_3_first_bad_version.py)
 - **Approach**:
@@ -53,5 +64,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day22 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_1_binary_search_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_2_search_insert_position.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_3_first_bad_version.py
+/done day22 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_1_binary_search_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_2_search_insert_position_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_3_first_bad_version.py
 ```
