@@ -18,6 +18,17 @@
 
 ---
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_1_sqrt_x_v2.py](./problem_1_sqrt_x_v2.py)
+- **Approach** — Binary-search candidate roots in `[0, x]` and return immediately when the midpoint squared equals `x`.
+  If the bounds cross, `h` is the largest integer whose square is at most `x`.
+- **Time Complexity** — `O(log(x + 1))` for positive `x`, with constant time for zero.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — For a non-square such as `x = 8`, the bounds cross at `l = 3` and `h = 2`. Returning `h` gives the floor square root.
+
+---
+
 ### Problem 2: Guess Number Higher or Lower
 - **Solution File**: [`problem_2_guess_number_higher_or_lower.py`](./problem_2_guess_number_higher_or_lower.py)
 - **Approach**:
@@ -42,5 +53,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day23 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_1_sqrt_x.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_2_guess_number_higher_or_lower.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_3_valid_perfect_square.py
+/done day23 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_1_sqrt_x_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_2_guess_number_higher_or_lower.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/23-oct/problem_3_valid_perfect_square.py
 ```
