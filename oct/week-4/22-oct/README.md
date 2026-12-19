@@ -62,7 +62,16 @@
 
 ---
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_3_first_bad_version_v2.py](./problem_3_first_bad_version_v2.py)
+- **Approach** — Search the valid version range `[1, n]`. A bad midpoint becomes the upper bound. A good midpoint moves the lower bound to the next version.
+  Return the upper bound when both bounds meet at the first bad version.
+- **Time Complexity** — `O(log N)` API calls.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — Starting at version `0` can call the API with an invalid version. With `n = 1`, starting at `1` returns `1` without an API call.
+
 ## 💬 Discord Submission Command
 ```text
-/done day22 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_1_binary_search_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_2_search_insert_position_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_3_first_bad_version.py
+/done day22 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_1_binary_search_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_2_search_insert_position_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/oct/week-4/22-oct/problem_3_first_bad_version_v2.py
 ```
