@@ -36,6 +36,14 @@
 - **Edge Case Missed on First Attempt**:
   Positions occurring before the initial appearance of `c` cleanly resolve during the backwards pass.
 
+#### Alternative Solution (v3)
+
+- **Solution File** — [problem_2_shortest_distance_to_a_character_v3.py](./problem_2_shortest_distance_to_a_character_v3.py)
+- **Approach** — Scan left to right and append each distance to the nearest target on the left, including the current index. Scan right to left and keep the smaller of the stored distance and the distance to the nearest target on the right.
+- **Time Complexity** — `O(N)` for a string of length `N`.
+- **Space Complexity** — `O(1)` auxiliary space and `O(N)` for the output list.
+- **Edge Case Missed on First Attempt** — With `s = "baa"` and `c = "a"`, the first position starts with an infinite distance. The backward pass replaces it with `1`.
+
 ---
 
 ### Problem 3: Goal Parser Interpretation
@@ -51,5 +59,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/10-nov/problem_1_length_of_last_word.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/10-nov/problem_2_shortest_distance_to_a_character.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/10-nov/problem_3_goal_parser_interpretation.py
+/done day10 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/10-nov/problem_1_length_of_last_word.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/10-nov/problem_2_shortest_distance_to_a_character_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/10-nov/problem_3_goal_parser_interpretation.py
 ```
