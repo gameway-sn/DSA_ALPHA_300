@@ -16,6 +16,14 @@
 - **Edge Case Missed on First Attempt**:
   Strings with non-alphabet characters (symbols, punctuation, digits, whitespace) and already-lowercase characters, which are preserved unchanged.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_1_to_lower_case_v2.py](./problem_1_to_lower_case_v2.py)
+- **Approach** — Walk the input string directly and use `isupper()` to identify uppercase letters. Shift each uppercase ASCII letter by 32 and append each result to a list, then join the list once.
+- **Time Complexity** — `O(N)` for a string of length `N`.
+- **Space Complexity** — `O(N)` for the result list.
+- **Edge Case Missed on First Attempt** — Mixed input such as `"AZ-09az"` produces `"az-09az"`. The fixed offset is valid for the problem's ASCII input. Python's `isupper()` also recognizes uppercase Unicode characters, which can require different conversions.
+
 ---
 
 ### Problem 2: Capitalize the Title
@@ -42,5 +50,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day2 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/02-nov/problem_1_to_lower_case.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/02-nov/problem_2_capitalize_the_title.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/02-nov/problem_3_defanging_an_ip_address.py
+/done day2 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/02-nov/problem_1_to_lower_case_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/02-nov/problem_2_capitalize_the_title.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/02-nov/problem_3_defanging_an_ip_address.py
 ```
