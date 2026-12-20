@@ -56,9 +56,18 @@
 - **Edge Case Missed on First Attempt**:
   Flushing the final run (`str(ct) + e`) after the character scan loop completes, and correctly returning `"1"` when `n = 1`.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_3_count_and_say_v2.py](./problem_3_count_and_say_v2.py)
+- **Approach** — Seed the previous term with `1`. Scan each term for runs of equal digits, appending each run's count and digit to a new list.
+  Use that list as the next term and join it after the final iteration.
+- **Time Complexity** — `O(S)`, where `S` is the sum of the lengths of the first `n` terms.
+- **Space Complexity** — `O(M)`, where `M` is the maximum term length through step `n`.
+- **Edge Case Missed on First Attempt** — When the input term is `"11"`, the scan sees no digit change. Appending the last run after the loop produces `"21"`.
+
 ---
 
 ## 💬 Discord Submission Command
 ```text
-/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_1_length_of_last_word_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_2_longest_common_prefix_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_3_count_and_say.py
+/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_1_length_of_last_word_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_2_longest_common_prefix_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_3_count_and_say_v2.py
 ```
