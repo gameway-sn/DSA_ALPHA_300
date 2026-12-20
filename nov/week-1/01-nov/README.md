@@ -36,6 +36,15 @@
 - **Edge Case Missed on First Attempt**:
   Empty input list `strs = []`, strings starting with `""`, or varying string lengths where one string terminates before mismatches occur.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_2_longest_common_prefix_v2.py](./problem_2_longest_common_prefix_v2.py)
+- **Approach** — Find the shortest string length, then compare each character position across all strings up to that length.
+  Return the prefix before the first mismatch. If every checked position matches, return the prefix of the shortest length.
+- **Time Complexity** — `O(N × (M + 1))` in the worst case for `N` strings and shortest length `M`.
+- **Space Complexity** — `O(1)` auxiliary space, with up to `O(M)` for the returned slice.
+- **Edge Case Missed on First Attempt** — An empty string later in the list, as in `["flower", "", "flow"]`, sets the scan bound to zero and returns `""`.
+
 ---
 
 ### Problem 3: Count and Say
@@ -51,5 +60,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_1_length_of_last_word_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_2_longest_common_prefix.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_3_count_and_say.py
+/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_1_length_of_last_word_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_2_longest_common_prefix_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_3_count_and_say.py
 ```
