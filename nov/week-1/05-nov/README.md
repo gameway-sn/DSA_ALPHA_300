@@ -7,6 +7,10 @@
 
 ## 📝 Problems & Solutions
 
+### Problem 1 · Valid Palindrome
+
+Pending Day 5 submission.
+
 ### Problem 2: Palindrome Number
 - **Solution File**: [`problem_2_palindrome_number.py`](./problem_2_palindrome_number.py)
 - **Approach**:
@@ -15,6 +19,15 @@
 - **Space Complexity**: `O(1)` auxiliary space.
 - **Edge Case Missed on First Attempt**:
   Negative numbers (e.g. `-121` returning `False`), and non-zero numbers ending in zero (e.g. `10` where reversed value `1 != 10`).
+
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_2_palindrome_number_v2.py](./problem_2_palindrome_number_v2.py)
+- **Approach** — Read digits from right to left using remainder and integer division by 10. Append each digit to the reversed value and compare it with the original input.
+  For zero and negative inputs, the loop is skipped and the comparison uses the initial reversed value of zero.
+- **Time Complexity** — `O(D)` for a positive integer with `D` decimal digits. Zero and negative inputs take constant time.
+- **Space Complexity** — `O(1)` auxiliary space for the problem's fixed-width integer inputs.
+- **Edge Case Missed on First Attempt** — Zero skips the digit loop and returns `True`. A negative value such as `-121` also skips the loop and returns `False` because it differs from zero.
 
 ---
 
@@ -30,6 +43,9 @@
 ---
 
 ## 💬 Discord Submission Command
+
+Replace the first placeholder once the Day 5 Valid Palindrome solution is pushed.
+
 ```text
-/done day5 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/05-nov/problem_1_valid_palindrome.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/05-nov/problem_2_palindrome_number.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/05-nov/problem_3_count_palindromic_substrings.py
+/done day5 <link_to_prob_1> https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/05-nov/problem_2_palindrome_number_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/05-nov/problem_3_count_palindromic_substrings.py
 ```
