@@ -40,12 +40,15 @@
 
 ### Problem 3 · Jewels and Stones
 
-Pending submission.
+- **Solution File** — [problem_3_jewels_and_stones.py](./problem_3_jewels_and_stones.py)
+- **Approach** — Build a set of jewel types, then scan the stones once.
+  Increment the count for each stone whose character is in the set.
+- **Time Complexity** — `O(J + S)` expected for `J` jewel characters and `S` stones.
+- **Space Complexity** — `O(J)` auxiliary space for the jewel set.
+- **Edge Case Missed on First Attempt** — With `jewels = "a"` and `stones = "aaA"`, both lowercase stones count, giving `2`. Membership is case-sensitive.
 
 ## 💬 Discord Submission Command
 
-Replace the final placeholder once the Jewels and Stones solution is pushed.
-
 ```text
-/done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_1_ransom_note.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_2_find_common_characters_v2.py <link_to_prob_3>
+/done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_1_ransom_note.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_2_find_common_characters_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_3_jewels_and_stones.py
 ```
