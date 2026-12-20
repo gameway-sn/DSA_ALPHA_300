@@ -27,6 +27,15 @@
 - **Edge Case Missed on First Attempt**:
   Empty strings `strs = [""]` yielding the zero tuple `(0, 0, ..., 0)` and single-character strings grouped accurately without key collisions.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_2_group_anagrams_v2.py](./problem_2_group_anagrams_v2.py)
+- **Approach** — Count each word's letters in 26 slots and use the count tuple as a dictionary key.
+  Store the words directly in their groups, then collect the groups from the dictionary's values.
+- **Time Complexity** — `O(N + C)` expected for `N` strings and `C` total characters, with a fixed 26-letter alphabet.
+- **Space Complexity** — `O(G)` auxiliary space for `G` distinct signatures, plus `O(N)` for the output groups.
+- **Edge Case Missed on First Attempt** — For `["", "a", ""]`, both empty strings have the all-zero signature and belong in the same group. Each input occurrence appears in the output.
+
 ---
 
 ### Problem 3: First Unique Character in a String
@@ -42,5 +51,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day3 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_1_valid_anagram.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_2_group_anagrams.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_3_first_unique_character_in_a_string.py
+/done day3 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_1_valid_anagram.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_2_group_anagrams_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_3_first_unique_character_in_a_string.py
 ```
