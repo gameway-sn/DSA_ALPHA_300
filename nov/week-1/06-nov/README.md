@@ -18,6 +18,17 @@
 
 ---
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_1_valid_palindrome_ii_allow_1_deletion_v2.py](./problem_1_valid_palindrome_ii_allow_1_deletion_v2.py)
+- **Approach** — Compare characters from both ends. At the first mismatch, check the ranges formed by skipping the left character or the right character.
+  Pass index bounds to the helper so both checks read directly from the original string.
+- **Time Complexity** — `O(N)` for a string of length `N`.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — In `"aab"`, skipping the left character leaves `"ab"`, while skipping the right character leaves `"aa"`. The right-side check makes the result true.
+
+---
+
 ### Problem 2: Longest Palindrome (count chars)
 - **Solution File**: [`problem_2_longest_palindrome_count_chars.py`](./problem_2_longest_palindrome_count_chars.py)
 - **Approach**:
@@ -51,5 +62,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_1_valid_palindrome_ii_allow_1_deletion.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_2_longest_palindrome_count_chars.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_3_palindrome_permutation.py
+/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_1_valid_palindrome_ii_allow_1_deletion_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_2_longest_palindrome_count_chars.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_3_palindrome_permutation.py
 ```
