@@ -26,12 +26,15 @@
 
 ### Problem 3 · Find and Replace Pattern
 
-Pending submission.
+- **Solution File** — [problem_3_find_and_replace_pattern.py](./problem_3_find_and_replace_pattern.py)
+- **Approach** — For each word of the same length as the pattern, scan the paired characters with fresh forward and reverse dictionaries.
+  Keep the word if both mappings stay consistent across every position.
+- **Time Complexity** — `O(W × (P + 1))` expected in the worst case for `W` words and a pattern of length `P`.
+- **Space Complexity** — `O(K)` auxiliary space for up to `K` distinct mapped characters per word, excluding the output list.
+- **Edge Case Missed on First Attempt** — With word `"aa"` and pattern `"ab"`, the first pair maps `a` to `a`. The second pair would map the same letter to `b`, so the word is rejected.
 
 ## Discord Submission Command
 
-Replace the final placeholder once the Find and Replace Pattern solution is pushed.
-
 ```text
-/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_1_isomorphic_strings.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_2_word_pattern.py <link_to_prob_3>
+/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_1_isomorphic_strings.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_2_word_pattern.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_3_find_and_replace_pattern.py
 ```
