@@ -16,6 +16,15 @@
 - **Edge Case Missed on First Attempt**:
   Strings with trailing whitespace or variable gaps between words (e.g. `"   fly me   to   the moon  "`), which whitespace-splitting cleans up automatically.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_1_length_of_last_word_v2.py](./problem_1_length_of_last_word_v2.py)
+- **Approach** — Scan backward past trailing spaces using `isalnum()`.
+  Then count consecutive letters up to the preceding space or the start of the string.
+- **Time Complexity** — `O(N)` in the worst case, where `N` is the length of the string.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — A single word with trailing spaces, such as `"hello   "`, exercises both the trailing-space scan and the start-of-string bound. Both versions return `5`.
+
 ---
 
 ### Problem 2: Longest Common Prefix
@@ -42,5 +51,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_1_length_of_last_word.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_2_longest_common_prefix.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_3_count_and_say.py
+/done day1 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_1_length_of_last_word_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_2_longest_common_prefix.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/01-nov/problem_3_count_and_say.py
 ```
