@@ -27,9 +27,25 @@
 - **Edge Case Missed on First Attempt**:
   Characters present in earlier words but entirely absent in later words (which must be eliminated with frequency 0), and safe dictionary iteration without mutating dict size mid-loop.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_2_find_common_characters_v2.py](./problem_2_find_common_characters_v2.py)
+- **Approach** — Count each word's letters in a 26-slot array and keep the smallest count seen for each letter across the words.
+  Emit each letter as many times as its minimum count, in alphabetical order.
+- **Time Complexity** — `O(C + 26N)` for `N` words with `C` total characters.
+- **Space Complexity** — `O(1)` auxiliary space for the two fixed-size arrays, excluding the output list.
+- **Edge Case Missed on First Attempt** — In `["aab", "aaa", "aa"]`, `b` has a minimum count of zero and `a` has a minimum count of two, so the result is `["a", "a"]`.
+
 ---
 
+### Problem 3 · Jewels and Stones
+
+Pending submission.
+
 ## 💬 Discord Submission Command
+
+Replace the final placeholder once the Jewels and Stones solution is pushed.
+
 ```text
-/done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_1_ransom_note.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_2_find_common_characters.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_3_jewels_and_stones.py
+/done day4 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_1_ransom_note.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/04-nov/problem_2_find_common_characters_v2.py <link_to_prob_3>
 ```
