@@ -38,6 +38,15 @@
 - **Edge Case Missed on First Attempt**:
   Strings where all characters have odd frequencies (e.g., `"aaaaa"` yielding full length 5, or all unique characters `"abc"` yielding length 1).
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_2_longest_palindrome_count_chars_v2.py](./problem_2_longest_palindrome_count_chars_v2.py)
+- **Approach** — Count each character, then add the largest even contribution from every frequency.
+  Count the odd frequencies and add one center character if at least one odd frequency exists.
+- **Time Complexity** — `O(N)` expected for a string of length `N`.
+- **Space Complexity** — `O(1)` auxiliary space for the fixed alphabet of 52 English letters.
+- **Edge Case Missed on First Attempt** — For `"aaabbc"`, the pairs contribute four characters. Although two frequencies are odd, only one leftover character fits at the center, so the result is `5`.
+
 ---
 
 ### Problem 3: Palindrome Permutation
@@ -62,5 +71,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_1_valid_palindrome_ii_allow_1_deletion_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_2_longest_palindrome_count_chars.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_3_palindrome_permutation.py
+/done day6 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_1_valid_palindrome_ii_allow_1_deletion_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_2_longest_palindrome_count_chars_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/06-nov/problem_3_palindrome_permutation.py
 ```
