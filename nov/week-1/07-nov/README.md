@@ -36,6 +36,15 @@
 - **Edge Case Missed on First Attempt**:
   Leading, multiple consecutive, and trailing whitespace cleanly handled without extra memory allocation or slice generation.
 
+#### Alternative Solution (v3)
+
+- **Solution File** — [problem_2_number_of_segments_in_a_string_v3.py](./problem_2_number_of_segments_in_a_string_v3.py)
+- **Approach** — Scan by index and count a segment when a non-space ASCII character appears at index zero or immediately after a literal space.
+  Each segment contributes one count at its first character.
+- **Time Complexity** — `O(N)` for an input string of length `N`.
+- **Space Complexity** — `O(1)` auxiliary space.
+- **Edge Case Missed on First Attempt** — For `"  hi  !  "`, the first segment starts after leading spaces and the second consists only of punctuation. The method returns `2`.
+
 ---
 
 ### Problem 3: Count Vowels and Consonants
@@ -51,5 +60,5 @@
 
 ## 💬 Discord Submission Command
 ```text
-/done day7 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/07-nov/problem_1_check_if_the_sentence_is_pangram.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/07-nov/problem_2_number_of_segments_in_a_string.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/07-nov/problem_3_count_vowels_and_consonants.py
+/done day7 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/07-nov/problem_1_check_if_the_sentence_is_pangram.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/07-nov/problem_2_number_of_segments_in_a_string_v3.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/07-nov/problem_3_count_vowels_and_consonants.py
 ```
