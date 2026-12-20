@@ -47,9 +47,18 @@
 - **Edge Case Missed on First Attempt**:
   Characters appearing 3 or more times (e.g. `"aaa"`, where alternating pop/insert cycles can inadvertently re-insert a previously seen character). A separate frequency map or tombstone/seen set ensures characters seen $\ge 2$ times are permanently flagged.
 
+#### Alternative Solution (v2)
+
+- **Solution File** — [problem_3_first_unique_character_in_a_string_v2.py](./problem_3_first_unique_character_in_a_string_v2.py)
+- **Approach** — Count each character in a dictionary on the first pass.
+  Scan the string again in index order and return the first index whose character has a count of one. Return `-1` if every character repeats.
+- **Time Complexity** — `O(N)` expected for a string of length `N`.
+- **Space Complexity** — `O(1)` auxiliary space for the fixed 26-letter alphabet.
+- **Edge Case Missed on First Attempt** — For `"aaa"`, the original pop-and-reinsert approach returns index `2`. The frequency map records three occurrences and returns `-1`.
+
 ---
 
 ## 💬 Discord Submission Command
 ```text
-/done day3 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_1_valid_anagram.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_2_group_anagrams_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_3_first_unique_character_in_a_string.py
+/done day3 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_1_valid_anagram.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_2_group_anagrams_v2.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-1/03-nov/problem_3_first_unique_character_in_a_string_v2.py
 ```
