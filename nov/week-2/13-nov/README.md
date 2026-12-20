@@ -17,7 +17,12 @@
 
 ### Problem 2 · Word Pattern
 
-Pending submission.
+- **Solution File** — [problem_2_word_pattern.py](./problem_2_word_pattern.py)
+- **Approach** — Split the input into words and check that their count matches the pattern length.
+  Scan each symbol and word pair, using two dictionaries to enforce a one-to-one mapping.
+- **Time Complexity** — `O(S)` expected for an input string of length `S`, including splitting and hashing the words.
+- **Space Complexity** — `O(S)` auxiliary space for the split words and the dictionaries.
+- **Edge Case Missed on First Attempt** — With pattern `"ab"` and input `"dog dog"`, the reverse dictionary detects that the same word would map to both symbols and returns false.
 
 ### Problem 3 · Find and Replace Pattern
 
@@ -25,8 +30,8 @@ Pending submission.
 
 ## Discord Submission Command
 
-Replace the two placeholders once the remaining solutions are pushed.
+Replace the final placeholder once the Find and Replace Pattern solution is pushed.
 
 ```text
-/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_1_isomorphic_strings.py <link_to_prob_2> <link_to_prob_3>
+/done day13 https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_1_isomorphic_strings.py https://github.com/gameway-sn/DSA_ALPHA_300/blob/main/nov/week-2/13-nov/problem_2_word_pattern.py <link_to_prob_3>
 ```
